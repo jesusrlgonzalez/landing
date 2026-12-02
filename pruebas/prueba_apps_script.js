@@ -10,7 +10,7 @@ function entorno() {
     LockService: { getScriptLock: () => ({ waitLock() {}, releaseLock() {} }) },
     CacheService: { getScriptCache: () => ({ get: (k) => cache[k] || null, put: (k, v) => { cache[k] = v; } }) },
     Utilities: { base64EncodeWebSafe: (s) => Buffer.from(s).toString('base64') },
-    MailApp: { sendEmail: (to, asunto, cuerpo) => correos.push({ to, asunto, cuerpo }) },
+    MailApp: { sendEmail: (m) => correos.push(m) },
     Session: { getEffectiveUser: () => ({ getEmail: () => 'propietario@example.com' }) },
     ContentService: { MimeType: { JSON: 'json' }, createTextOutput: (t) => ({ setMimeType: () => ({ texto: t }) }) },
   };
@@ -24,10 +24,12 @@ const base = { pieza: 'revisar-tambien-lo-que-el-modelo-acepta', titulo: 'Revisa
 
 let c = entorno(); let r = post(c, base);
 assert.strictEqual(r.ok, true); assert.strictEqual(c.filas.length, 1); assert.strictEqual(c.filas[0].length, 15);
-assert.strictEqual(c.filas[0][1], base.pieza); assert.strictEqual(c.filas[0][13], 'Nuevo'); assert.strictEqual(c.correos.length, 1);
-console.log('OK guarda una fila de 15 columnas y avisa por correo');
+assert.strictEqual(c.filas[0][1], base.pieza); assert.strictEqual(c.filas[0][13], 'Nuevo'); assert.strictEqual(c.correos.length, 2);
+assert.strictEqual(c.correos[0].to, 'jesus.rl.gonzalez@outlook.com'); assert.strictEqual(c.correos[0].replyTo, base.correo);
+assert.strictEqual(c.correos[1].to, base.correo); assert.strictEqual(c.correos[1].replyTo, 'jesus.rl.gonzalez@outlook.com'); assert.ok(c.correos[1].body.startsWith('Hola Ana:'));
+console.log('OK guarda una fila, te avisa en Outlook y confirma al visitante con respuesta a tu Outlook');
 
-r = post(c, base); assert.strictEqual(r.ok, true); assert.strictEqual(c.filas.length, 1);
+r = post(c, base); assert.strictEqual(r.ok, true); assert.strictEqual(c.filas.length, 1); assert.strictEqual(c.correos.length, 2);
 console.log('OK ignora el envío repetido del mismo correo en la misma página');
 
 c = entorno(); r = post(c, Object.assign({}, base, { sitio_web: 'http://spam' })); assert.strictEqual(r.ok, true); assert.strictEqual(c.filas.length, 0);

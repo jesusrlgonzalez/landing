@@ -9,8 +9,12 @@ var CONFIG = {
   HOJA_ID: '1rK-t7Kfp5eEl2QEu2B278padnZvMgZpant5x2HdKIXs',
   PESTANA: 'Contactos',
   ORIGEN_PERMITIDO: 'https://jesusrlgonzalez.github.io/landing/',
-  NOTIFICAR_POR_CORREO: true,      // aviso a tu propia cuenta de Google con cada contacto
-  ESPERA_MISMO_CORREO_SEG: 60      // evita envíos repetidos del mismo correo
+  CORREO_AVISOS: 'jesus.rl.gonzalez@outlook.com',   // recibe un aviso con cada contacto nuevo
+  NOMBRE_REMITENTE: 'Jesús R. L. González',
+  CONFIRMAR_AL_VISITANTE: true,    // correo de confirmación a quien deja sus datos (las respuestas llegan a CORREO_AVISOS)
+  ESPERA_MISMO_CORREO_SEG: 60,     // evita envíos repetidos del mismo correo
+  AVISO_URL: 'https://jesusrlgonzalez.github.io/landing/aviso-de-privacidad/',
+  LINKEDIN: 'https://www.linkedin.com/in/jesus-r-l-gonzalez/'
 };
 
 var LIMITES = { nombre: 120, correo: 254, empresa: 150, puesto: 120, interes: 80, mensaje: 1000, titulo: 200, pieza: 80, version_aviso: 20, pagina: 300 };
@@ -43,11 +47,27 @@ function doPost(e) {
     }
     cache.put(clave, '1', CONFIG.ESPERA_MISMO_CORREO_SEG);
 
-    if (CONFIG.NOTIFICAR_POR_CORREO) {
-      MailApp.sendEmail(Session.getEffectiveUser().getEmail(),
-        'Nuevo contacto: ' + x.titulo,
-        x.nombre + ' (' + x.correo + ')\nEmpresa: ' + (x.empresa || '—') + '\nPuesto: ' + (x.puesto || '—') +
-        '\nInterés: ' + x.interes + '\nMensaje: ' + (x.mensaje || '—') + '\nPágina: ' + x.pagina);
+    MailApp.sendEmail({
+      to: CONFIG.CORREO_AVISOS,
+      replyTo: x.correo,
+      name: 'Formulario de publicaciones',
+      subject: 'Nuevo contacto: ' + x.titulo,
+      body: x.nombre + ' (' + x.correo + ')\nEmpresa: ' + (x.empresa || '—') + '\nPuesto: ' + (x.puesto || '—') +
+        '\nInterés: ' + x.interes + '\nMensaje: ' + (x.mensaje || '—') + '\nAcepta novedades: ' + x.acepta_novedades +
+        '\nPágina: ' + x.pagina + '\n\nResponde a este correo para escribirle directamente.'
+    });
+    if (CONFIG.CONFIRMAR_AL_VISITANTE) {
+      MailApp.sendEmail({
+        to: x.correo,
+        replyTo: CONFIG.CORREO_AVISOS,
+        name: CONFIG.NOMBRE_REMITENTE,
+        subject: 'Recibí tus datos · ' + x.titulo,
+        body: 'Hola ' + x.nombre.split(' ')[0] + ':\n\n' +
+          'Gracias por dejar tus datos en la página de «' + x.titulo + '». Revisaré tu mensaje y te escribiré personalmente.\n\n' +
+          'Si quieres añadir algo, responde a este correo.\n\n' +
+          CONFIG.NOMBRE_REMITENTE + '\nCiencia de datos aplicada a calidad y manufactura\n' + CONFIG.LINKEDIN + '\n\n' +
+          'Aviso de privacidad: ' + CONFIG.AVISO_URL
+      });
     }
     return responder_({ ok: true });
   } catch (err) {

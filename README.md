@@ -16,6 +16,7 @@ Publicación en LinkedIn ──► p/<página>/  (GitHub Pages)
         Google Drive · «Contactos desde publicaciones» · pestaña Contactos
 ```
 
+- Con cada contacto: una fila nueva en la hoja, un aviso a jesus.rl.gonzalez@outlook.com (al responderlo le escribes directamente al visitante) y un correo de confirmación para el visitante (sus respuestas llegan a tu Outlook).
 - No usa cookies ni analítica.
 - El formulario queda desactivado mientras falten la dirección del script o los datos del aviso de privacidad.
 - Protecciones: campo trampa contra robots, tiempo mínimo de llenado, validación en el servidor, origen permitido, bloqueo de envíos repetidos y neutralización de fórmulas en la hoja.

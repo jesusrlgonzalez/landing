@@ -168,7 +168,7 @@ def aviso(s):
 <p><strong>Necesarias:</strong> responder a tu solicitud y, si lo pides, coordinar contigo una prueba de la primera versión de un proyecto o una conversación profesional.</p>
 <p><strong>Adicionales, solo con tu consentimiento:</strong> enviarte novedades sobre nuevas publicaciones y proyectos. Si no marcas la casilla correspondiente, tus datos no se usarán para esta finalidad. Puedes retirar tu consentimiento en cualquier momento escribiendo al correo de contacto.</p>
 <h2>Dónde se guardan</h2>
-<p>Los datos se registran en una hoja de cálculo de Google Drive de la cuenta del responsable, con acceso restringido. Google presta el servicio de almacenamiento como proveedor. El sitio se aloja en GitHub Pages. Tus datos no se venden ni se transfieren a terceros.</p>
+<p>Los datos se registran en una hoja de cálculo de Google Drive de la cuenta del responsable, con acceso restringido, y se recibe un aviso con ellos en su buzón de correo. Google y Microsoft prestan esos servicios como proveedores. Al enviar el formulario recibirás un correo de confirmación. El sitio se aloja en GitHub Pages. Tus datos no se venden ni se transfieren a terceros.</p>
 <h2>Conservación</h2>
 <p>Los datos se conservan mientras atiendo tu solicitud y hasta {E(a['conservacion_meses'])} meses después del último contacto; después se eliminan.</p>
 <h2>Tus derechos</h2>
