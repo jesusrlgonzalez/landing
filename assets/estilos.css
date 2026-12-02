@@ -47,3 +47,5 @@ footer .contenido{max-width:1080px;margin:0 auto;padding:1.25rem;display:flex;fl
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 .ir-form{display:none;margin:0 0 1.25rem}
 @media (max-width:860px){.ir-form{display:block}.barra .titular{display:none}}
+.reclutador{border-top:4px solid var(--teal)}
+.reclutador ul{margin:.2rem 0 .8rem;padding-left:1.2rem}

@@ -26,14 +26,15 @@
 <div>
 <figure class="figura"><img src="/landing/assets/img/el-error-que-decidi-no-esconder.webp" width="720" height="900" alt="El error que decidí no esconder" loading="eager"></figure>
 <section class="tarjeta"><h2>De qué trata</h2><p>En la primera versión de C-MAPSS calculé pendientes con toda la trayectoria de cada motor, incluidos ciclos que todavía no habían ocurrido en el momento de inspeccionar. Al quitar esa fuga, la concordancia con la vida real cayó a 0.46.</p>
-<p>No borré ese paso. Rehíce el modelo para que en cada inspección use solo los últimos 20 ciclos disponibles, y añadí una prueba automática que reescribe los datos posteriores y comprueba que las variables no cambian. El modelo landmark rediseñado alcanzó una concordancia de 0.85 en la prueba oficial (IC95 % 0.80–0.89). El repositorio documenta el cambio de enfoque; son etapas distintas, no una comparación controlada de un único cambio.</p><p class="limite">Son datos simulados de NASA, con un solo régimen de operación; no es un sistema en planta.</p><p class="pregunta">¿Qué prueba usas para asegurarte de que tu modelo no ve el futuro?</p></section>
+<p>No borré ese paso. Rehíce el modelo para que en cada inspección use solo los últimos 20 ciclos disponibles, y añadí una prueba automática que reescribe los datos posteriores y comprueba que las variables no cambian. El modelo landmark rediseñado alcanzó una concordancia de 0.85 en la prueba oficial (IC95 % 0.80–0.89). El repositorio documenta el cambio de enfoque; son etapas distintas, no una comparación controlada de un único cambio.</p><p class="limite">Son datos simulados de NASA, con un solo régimen de operación; no es un sistema en planta. El MVP del proyecto ya convierte las órdenes de trabajo de una planta en la lista semanal de intervención.</p><p class="pregunta">¿Qué prueba usas para asegurarte de que tu modelo no ve el futuro?</p><p class="nota" lang="de"><strong>Auf Deutsch:</strong> Ein frühes C-MAPSS-Modell erreichte 0,82, weil es zukünftige Zyklen nutzte. Ohne dieses Datenleck fiel es auf 0,46; das neue Landmark-Modell erreicht 0,85, abgesichert durch einen automatischen Test gegen den Blick in die Zukunft (simulierte NASA-Daten).</p></section>
 <section class="tarjeta"><h2>Pruébalo</h2><p>Eliges la razón de costo entre falla y mantenimiento preventivo y ves qué motores conviene intervenir esta semana.</p>
 <div class="enlaces"><a class="boton" href="https://jesusrlgonzalez.github.io/predictive-maintenance-survival-cmapss/" rel="noopener">Abrir la demo</a><a class="boton secundario" href="https://github.com/jesusrlgonzalez/predictive-maintenance-survival-cmapss" rel="noopener">Ver el código y sus límites</a></div>
-<p class="nota">La demo usa datos públicos, simulados o sintéticos. No es un resultado con un cliente.</p></section>
+<p class="nota">La demo usa datos públicos, simulados o sintéticos. No es un resultado con un cliente.</p></section><section class="tarjeta reclutador"><h2>Para equipos de contratación</h2><p><strong>Qué demuestra este caso:</strong></p><ul><li>Análisis de supervivencia (Weibull AFT y Cox)</li><li>Validación sin fuga temporal, con prueba automática</li><li>Comparación de políticas de mantenimiento por costo</li><li>MVP que convierte órdenes de trabajo en una lista semanal</li></ul><p>Busco incorporarme a un equipo de ciencia de datos, analítica industrial, calidad u operaciones. Vivo en Tlaxcala y puedo trabajar de forma presencial, híbrida o remota.</p>
+<div class="enlaces"><a class="boton secundario" href="https://www.linkedin.com/in/jesus-r-l-gonzalez/" rel="noopener">Ver mi perfil completo</a><a class="boton secundario" href="#t-form">Proponer una conversación</a></div></section>
 </div>
 <div><section class="tarjeta" aria-labelledby="t-form">
-<h2 id="t-form">Pruébalo con las órdenes de trabajo de tu planta</h2>
-<p>Estoy preparando pruebas de la primera versión con datos reales. Déjame tus datos y te escribo para ver si encaja con tu caso.</p>
+<h2 id="t-form">Pruébalo o conversemos</h2>
+<p>Si eres de una empresa, coordinamos una prueba de la primera versión con las órdenes de trabajo de tu planta. Si reclutas, cuéntame la posición.</p>
 <form id="form-contacto" novalidate data-aviso-completo="no" data-linkedin="https://www.linkedin.com/in/jesus-r-l-gonzalez/">
 <input type="hidden" name="pieza" value="el-error-que-decidi-no-esconder">
 <input type="hidden" name="titulo" value="El error que decidí no esconder">
@@ -46,7 +47,7 @@
 <div class="campo"><label for="interes">¿Qué te interesa?</label><select id="interes" name="interes" required>
 <option value="">Elige una opción</option>
 <option>Probar la primera versión con mis datos</option>
-<option>Conversar sobre una oportunidad laboral</option>
+<option>Tengo una vacante o un proceso de selección</option>
 <option>Colaborar en un proyecto</option>
 <option>Otro</option>
 </select></div>

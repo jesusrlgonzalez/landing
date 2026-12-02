@@ -8,7 +8,7 @@
   "cuerpo": [
    "En un ejemplo didáctico reproducible se representan dos órdenes y tres etiquetas: una orden tiene dos etiquetas. El total original es 300, el JOIN devuelve 400 y EXISTS recupera 300 si la tarea es filtrar órdenes. Ante un indicador industrial, elegiría primero el grano de la tabla y comprobaría la cardinalidad antes de agregar."
   ],
-  "limite": "Ejemplo sintético calculado en SQLite, no un incidente empresarial. Si se necesita detalle por etiqueta, el grano debe cambiar explícitamente.",
+  "limite": "Ejemplo sintético calculado en SQLite, no un incidente empresarial. Si se necesita detalle por etiqueta, el grano debe cambiar explícitamente. El ejemplo es pequeño a propósito: la misma comprobación se aplica a cualquier tabla real.",
   "pregunta": "¿Qué conciliación de totales exiges antes de aceptar tus indicadores de costos?",
   "oferta": "en un indicador de tu operación",
   "demo": "",
@@ -16,7 +16,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/analitica-industrial-ejemplos/blob/main/ejemplos/01_join_infla_totales.py",
   "codigo_requiere_repo_ejemplos": true,
   "trayectoria": false,
-  "cta": "¿Te gustaría verlo funcionar en un indicador de tu operación? Aquí puedes dejarme tus datos: https://jesusrlgonzalez.github.io/landing/p/el-total-que-crece-sin-producir-mas/"
+  "cta": "Para revisarlo en un indicador de tu operación o conversar sobre una posición en tu equipo, aquí está mi contacto: https://jesusrlgonzalez.github.io/landing/p/el-total-que-crece-sin-producir-mas/",
+  "resumen_de": "Ein gültiger JOIN kann Summen aufblähen; Granularität und Kardinalität gehören vor jede Aggregation geprüft."
  },
  {
   "slug": "la-firma-del-defecto-orienta-la-inspeccion",
@@ -27,7 +28,7 @@
   "cuerpo": [
    "En Scrap & COPQ separé las señales por firma del defecto: el informe distingue porosidad vinculada al desgaste y defectos dimensionales vinculados al dispositivo de sujeción. Esa separación permite plantear verificaciones diferentes, en lugar de aplicar la misma intervención a todas las señales."
   ],
-  "limite": "El generador de la planta sintética sembró esos mecanismos; la asociación es una hipótesis para comprobar en una planta, no una causa demostrada en clientes.",
+  "limite": "El generador de la planta sintética sembró esos mecanismos; la asociación es una hipótesis para comprobar en una planta, no una causa demostrada en clientes. El diagnóstico ya tiene un modo «Tus datos» que procesa el Excel de una planta real dentro de tu navegador.",
   "pregunta": "¿Qué evidencia física recogerías en tu planta para distinguir desgaste de un problema de sujeción?",
   "oferta": "con el registro de scrap de tu planta",
   "demo": "https://jesusrlgonzalez.github.io/scrap-copq-analytics/",
@@ -35,7 +36,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/scrap-copq-analytics/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "¿Lo ves útil? Deja tus datos y conversamos sobre una prueba con el registro de scrap de tu planta: https://jesusrlgonzalez.github.io/landing/p/la-firma-del-defecto-orienta-la-inspeccion/"
+  "cta": "Si quieres verlo funcionar con el registro de scrap de tu planta o conversar sobre una posición en tu equipo, déjame tus datos: https://jesusrlgonzalez.github.io/landing/p/la-firma-del-defecto-orienta-la-inspeccion/",
+  "resumen_de": "Fehlersignaturen können in einer synthetischen Qualitätsstudie unterschiedliche Prüfhypothesen leiten."
  },
  {
   "slug": "rechazar-datos-antes-de-predecir",
@@ -54,7 +56,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/steel-plates-quality-mlops/blob/main/docs/ml/09_model_lineage_and_batch_inference.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "¿Lo ves útil? Deja tus datos y conversamos sobre una prueba con las inspecciones de tu línea: https://jesusrlgonzalez.github.io/landing/p/rechazar-datos-antes-de-predecir/"
+  "cta": "¿Buscas a alguien que haga esto en tu empresa o en tu equipo? Pruébalo con las inspecciones de tu línea y déjame tus datos: https://jesusrlgonzalez.github.io/landing/p/rechazar-datos-antes-de-predecir/",
+  "resumen_de": "Ein strikter Merkmalsvertrag lehnt unerwartete oder fehlende Spalten vor der Batch-Inferenz ab."
  },
  {
   "slug": "tiempo-liberado-frente-a-dinero-ahorrado",
@@ -65,7 +68,7 @@
   "cuerpo": [
    "En un escenario didáctico de remuneración fija, distinguiría capacidad liberada de desembolso evitado: 10 horas recuperadas y 0 de reducción inmediata de nómina. Para defender el retorno, mediría qué trabajo adicional se realizó o qué gasto se evitó, no solo el tiempo de una tarea."
   ],
-  "limite": "Los supuestos son ilustrativos; no hay datos de nómina de una empresa ni evaluación real de retorno.",
+  "limite": "Los supuestos son ilustrativos; no hay datos de nómina de una empresa ni evaluación real de retorno. El ejemplo es pequeño a propósito: la misma comprobación se aplica a cualquier tabla real.",
   "pregunta": "¿Qué resultado exigirías en tu operación para convertir el tiempo liberado en un beneficio económico?",
   "oferta": "en un indicador de tu operación",
   "demo": "",
@@ -73,7 +76,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/analitica-industrial-ejemplos/blob/main/ejemplos/02_tiempo_liberado_vs_ahorro.py",
   "codigo_requiere_repo_ejemplos": true,
   "trayectoria": false,
-  "cta": "Si quieres llevarlo en un indicador de tu operación, empieza por esta página: https://jesusrlgonzalez.github.io/landing/p/tiempo-liberado-frente-a-dinero-ahorrado/"
+  "cta": "Si quieres aplicar esta comprobación en un indicador de tu operación o buscas a alguien de datos para tu equipo, déjame tus datos: https://jesusrlgonzalez.github.io/landing/p/tiempo-liberado-frente-a-dinero-ahorrado/",
+  "resumen_de": "Freigewordene Kapazität ist keine Kosteneinsparung; entscheidend ist, was sich bei Ausgaben oder Output ändert."
  },
  {
   "slug": "el-error-que-decidi-no-esconder",
@@ -85,7 +89,7 @@
    "En la primera versión de C-MAPSS calculé pendientes con toda la trayectoria de cada motor, incluidos ciclos que todavía no habían ocurrido en el momento de inspeccionar. Al quitar esa fuga, la concordancia con la vida real cayó a 0.46.",
    "No borré ese paso. Rehíce el modelo para que en cada inspección use solo los últimos 20 ciclos disponibles, y añadí una prueba automática que reescribe los datos posteriores y comprueba que las variables no cambian. El modelo landmark rediseñado alcanzó una concordancia de 0.85 en la prueba oficial (IC95 % 0.80–0.89). El repositorio documenta el cambio de enfoque; son etapas distintas, no una comparación controlada de un único cambio."
   ],
-  "limite": "Son datos simulados de NASA, con un solo régimen de operación; no es un sistema en planta.",
+  "limite": "Son datos simulados de NASA, con un solo régimen de operación; no es un sistema en planta. El MVP del proyecto ya convierte las órdenes de trabajo de una planta en la lista semanal de intervención.",
   "pregunta": "¿Qué prueba usas para asegurarte de que tu modelo no ve el futuro?",
   "oferta": "con las órdenes de trabajo de tu planta",
   "demo": "https://jesusrlgonzalez.github.io/predictive-maintenance-survival-cmapss/",
@@ -93,7 +97,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/predictive-maintenance-survival-cmapss",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "¿Te gustaría verlo funcionar con las órdenes de trabajo de tu planta? Aquí puedes dejarme tus datos: https://jesusrlgonzalez.github.io/landing/p/el-error-que-decidi-no-esconder/"
+  "cta": "Si quieres probarlo con las órdenes de trabajo de tu planta o evaluar mi perfil para tu equipo, aquí encontrarás todo: https://jesusrlgonzalez.github.io/landing/p/el-error-que-decidi-no-esconder/",
+  "resumen_de": "Ein frühes C-MAPSS-Modell erreichte 0,82, weil es zukünftige Zyklen nutzte. Ohne dieses Datenleck fiel es auf 0,46; das neue Landmark-Modell erreicht 0,85, abgesichert durch einen automatischen Test gegen den Blick in die Zukunft (simulierte NASA-Daten)."
  },
  {
   "slug": "que-registrar-antes-del-pedido",
@@ -105,7 +110,7 @@
    "En la app de ruta de Predix definí tres datos por visita: unidades dejadas, caducadas recogidas y una marca de «agotado al llegar». Las ventas entre visitas salen de las dos primeras. La marca existe porque un intervalo agotado no dice cuánto se habría vendido, sino que la demanda fue al menos lo que se dejó; marcarlo actualiza la sugerencia en el momento.",
    "En la ruta simulada incluida (23 tiendas, 12 semanas), tratar esos intervalos como censurados bajó el error de la demanda del 18 % al 10 %."
   ],
-  "limite": "Es un prototipo con datos sintéticos; pérdidas, traspasos o devoluciones no registradas exigirían ampliar el registro.",
+  "limite": "Es un prototipo con datos sintéticos; pérdidas, traspasos o devoluciones no registradas exigirían ampliar el registro. La app ya acepta el historial real de visitas de una ruta.",
   "pregunta": "¿Qué movimiento de inventario registrarías en tu operación antes de confiar en el saldo calculado?",
   "oferta": "con tus rutas de reparto",
   "demo": "https://jesusrlgonzalez.github.io/predix/",
@@ -113,7 +118,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/predix",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Para probar esta comprobación con tus rutas de reparto, deja tus datos en esta página: https://jesusrlgonzalez.github.io/landing/p/que-registrar-antes-del-pedido/"
+  "cta": "En esta página está la demo para probarlo con tus rutas de reparto y, si reclutas para un equipo de datos o calidad, cómo contactarme: https://jesusrlgonzalez.github.io/landing/p/que-registrar-antes-del-pedido/",
+  "resumen_de": "Die Touren-App von Predix erfasst gelieferte Einheiten, abgelaufene Ware und Ausverkäufe; ein ausverkauftes Intervall zeigt nur, dass die Nachfrage mindestens so hoch war (synthetische Daten, Prototyp)."
  },
  {
   "slug": "revisar-tambien-lo-que-el-modelo-acepta",
@@ -133,7 +139,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/steel-plates-quality-mlops",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Abrí una página para quien quiera probarlo con las inspecciones de tu línea: https://jesusrlgonzalez.github.io/landing/p/revisar-tambien-lo-que-el-modelo-acepta/"
+  "cta": "Si quieres probarlo con las inspecciones de tu línea o evaluar mi perfil para tu equipo, aquí encontrarás todo: https://jesusrlgonzalez.github.io/landing/p/revisar-tambien-lo-que-el-modelo-acepta/",
+  "resumen_de": "Meine Triage für Steel Plates schätzte 1,6 unentdeckte Fehler (0–8,2); die aufgedeckten Labels zeigten 5. Deshalb liefert sie zusätzlich eine Auditstichprobe der akzeptierten Teile (öffentliche UCI-Daten, angenommene Kosten)."
  },
  {
   "slug": "de-alemania-a-mexico-2022-2026",
@@ -152,7 +159,8 @@
   "codigo": "",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": true,
-  "cta": "Si cambiaste de país o de sector y quieres compartir tu experiencia, aquí puedes dejarme tus datos: https://jesusrlgonzalez.github.io/landing/p/de-alemania-a-mexico-2022-2026/"
+  "cta": "Si reclutas para un equipo de datos o calidad, o cambiaste de país y quieres compartir tu experiencia, aquí está mi contacto: https://jesusrlgonzalez.github.io/landing/p/de-alemania-a-mexico-2022-2026/",
+  "resumen_de": "2022 bin ich nach Mexiko zurückgekehrt. Die folgenden Jahre dienten dem Neuanfang und der fachlichen Weiterbildung (UTEL, EBAC) – keine Anstellung, und das sage ich offen."
  },
  {
   "slug": "comparar-motores-de-edades-semejantes",
@@ -163,7 +171,7 @@
   "cuerpo": [
    "En el monitor de C-MAPSS, el README indica que la referencia debe corresponder al mismo rango de edad: los motores jóvenes pueden diferir de trayectorias completas de entrenamiento sin que exista una anomalía. Antes de investigar un sensor, comprobaría la comparabilidad de las poblaciones."
   ],
-  "limite": "Datos simulados de NASA; la comparación por edad no elimina otras diferencias de régimen ni demuestra desempeño en una flota real.",
+  "limite": "Datos simulados de NASA; la comparación por edad no elimina otras diferencias de régimen ni demuestra desempeño en una flota real. El MVP del proyecto ya convierte las órdenes de trabajo de una planta en la lista semanal de intervención.",
   "pregunta": "¿Qué contexto de operación conservarías en tu planta para construir una referencia de monitoreo?",
   "oferta": "con las órdenes de trabajo de tu planta",
   "demo": "https://jesusrlgonzalez.github.io/predictive-maintenance-survival-cmapss/",
@@ -171,7 +179,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/predictive-maintenance-survival-cmapss/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Si quieres llevarlo con las órdenes de trabajo de tu planta, empieza por esta página: https://jesusrlgonzalez.github.io/landing/p/comparar-motores-de-edades-semejantes/"
+  "cta": "Si diriges calidad u operaciones, puedes probarlo con las órdenes de trabajo de tu planta; si buscas talento de datos para tu equipo, ahí también está mi contacto: https://jesusrlgonzalez.github.io/landing/p/comparar-motores-de-edades-semejantes/",
+  "resumen_de": "Motorwerte sollten mit Referenzen gleichen Alters verglichen werden, bevor man eine Verteilungsverschiebung deutet."
  },
  {
   "slug": "una-probabilidad-no-viaja-sola",
@@ -190,7 +199,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/aps-failure-intelligence/blob/main/docs/10_calibration.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "¿Lo ves útil? Deja tus datos y conversamos sobre una prueba con las alertas de tu flota: https://jesusrlgonzalez.github.io/landing/p/una-probabilidad-no-viaja-sola/"
+  "cta": "Demo, código y contacto en una sola página, para probarlo con las alertas de tu flota o para hablar de una vacante: https://jesusrlgonzalez.github.io/landing/p/una-probabilidad-no-viaja-sola/",
+  "resumen_de": "APS zeigt, warum die Kalibrierung erneut geprüft werden muss, wenn sich die Zielpopulation ändert."
  },
  {
   "slug": "una-explicacion-convincente-tambien-puede-ser-fragil",
@@ -209,7 +219,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/predictive-quality-mlops/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Si quieres revisarlo con lotes de tu proceso, déjame tus datos aquí: https://jesusrlgonzalez.github.io/landing/p/una-explicacion-convincente-tambien-puede-ser-fragil/"
+  "cta": "¿Buscas a alguien que haga esto en tu empresa o en tu equipo? Pruébalo con lotes de tu proceso y déjame tus datos: https://jesusrlgonzalez.github.io/landing/p/una-explicacion-convincente-tambien-puede-ser-fragil/",
+  "resumen_de": "Instabile SHAP-Rangfolgen mahnen zur Vorsicht vor kausalen Aussagen über den Prozess."
  },
  {
   "slug": "el-entorno-tambien-se-debe-conservar",
@@ -228,7 +239,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/steel-plates-quality-mlops/blob/main/docs/ml/09_model_lineage_and_batch_inference.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Si quieres revisarlo con las inspecciones de tu línea, déjame tus datos aquí: https://jesusrlgonzalez.github.io/landing/p/el-entorno-tambien-se-debe-conservar/"
+  "cta": "Si lideras mantenimiento, calidad o datos, aquí puedes probarlo con las inspecciones de tu línea; si tienes una vacante, también puedes proponerme una conversación: https://jesusrlgonzalez.github.io/landing/p/el-entorno-tambien-se-debe-conservar/",
+  "resumen_de": "Eine festgelegte Laufzeitumgebung und Regressionstests gehören zu einer reproduzierbaren Umgebung."
  },
  {
   "slug": "elegir-una-politica-no-solo-un-predictor",
@@ -240,7 +252,7 @@
    "En C-MAPSS no me quedé en la capacidad del modelo para ordenar motores. Comparé cuatro políticas de mantenimiento con un backtest, en el que cada motor se evalúa con un modelo que no lo vio. Con un costo de falla diez veces mayor que el de un preventivo:\n- La sustitución por edad cuesta 9.64 por mil ciclos y aprovecha el 50 % de la vida útil.\n- La política por condición cuesta 5.80 y aprovecha el 91 %, con una falla en servicio.",
    "En el escenario base, la diferencia es de −3.84 (IC95 % −4.49 a −2.77). La ventaja de la política por condición se mantiene en las razones de costo evaluadas, de 2 a 50."
   ],
-  "limite": "Costos ilustrativos e inspección supuesta gratuita, con datos simulados de NASA. Una planta añadiría el costo de inspeccionar y su capacidad de taller.",
+  "limite": "Costos ilustrativos e inspección supuesta gratuita, con datos simulados de NASA. Una planta añadiría el costo de inspeccionar y su capacidad de taller. El MVP del proyecto ya convierte las órdenes de trabajo de una planta en la lista semanal de intervención.",
   "pregunta": "¿Sustituir por edad o esperar una señal de condición?",
   "oferta": "con las órdenes de trabajo de tu planta",
   "demo": "https://jesusrlgonzalez.github.io/predictive-maintenance-survival-cmapss/",
@@ -248,7 +260,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/predictive-maintenance-survival-cmapss",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "¿Quieres probar la primera versión con las órdenes de trabajo de tu planta? Déjame tus datos y te escribo: https://jesusrlgonzalez.github.io/landing/p/elegir-una-politica-no-solo-un-predictor/"
+  "cta": "¿Buscas a alguien que haga esto en tu empresa o en tu equipo? Pruébalo con las órdenes de trabajo de tu planta y déjame tus datos: https://jesusrlgonzalez.github.io/landing/p/elegir-una-politica-no-solo-un-predictor/",
+  "resumen_de": "Ich habe vier Instandhaltungsstrategien verglichen, nicht nur Modellkennzahlen: zustandsorientiert 5,80 gegenüber altersbasiertem Austausch 9,64 pro 1.000 Zyklen (simulierte C-MAPSS-Daten, illustrative Kosten)."
  },
  {
   "slug": "congelar-la-frontera-de-un-pronostico",
@@ -260,7 +273,7 @@
    "En Predix entrené con enero de 2024 a junio de 2025 y evalué con julio a diciembre de 2025, un periodo que el modelo nunca usó para ajustarse. Es la forma de medir el desempeño fuera de muestra con la misma secuencia con que se usaría.",
    "Si lo llevara a una operación real, registraría además cuándo estuvo disponible cada dato y si se corrigió después: la fecha del evento no siempre coincide con el momento en que se conoce."
   ],
-  "limite": "Son tiendas sintéticas; el proyecto no versiona revisiones tardías de datos.",
+  "limite": "Son tiendas sintéticas; el proyecto no versiona revisiones tardías de datos. La app ya acepta el historial real de visitas de una ruta.",
   "pregunta": "¿Cómo evaluar un pronóstico sin dejar que el modelo vea el periodo que intenta pronosticar?",
   "oferta": "con tus rutas de reparto",
   "demo": "https://jesusrlgonzalez.github.io/predix/",
@@ -268,7 +281,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/predix",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "¿Te gustaría verlo funcionar con tus rutas de reparto? Aquí puedes dejarme tus datos: https://jesusrlgonzalez.github.io/landing/p/congelar-la-frontera-de-un-pronostico/"
+  "cta": "Si quieres probarlo con tus rutas de reparto o evaluar mi perfil para tu equipo, aquí encontrarás todo: https://jesusrlgonzalez.github.io/landing/p/congelar-la-frontera-de-un-pronostico/",
+  "resumen_de": "Predix wird mit Jan. 2024 – Jun. 2025 trainiert und mit Jul. – Dez. 2025 bewertet. Im Betrieb sollte zusätzlich erfasst werden, wann jeder Datenpunkt verfügbar war (synthetische Daten)."
  },
  {
   "slug": "comprobar-el-universo-del-tablero",
@@ -287,7 +301,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/steel-plates-quality-mlops/blob/main/docs/evidence/powerbi_ml_reconciliation.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Para probar esta comprobación con las inspecciones de tu línea, deja tus datos en esta página: https://jesusrlgonzalez.github.io/landing/p/comprobar-el-universo-del-tablero/"
+  "cta": "En esta página está la demo para probarlo con las inspecciones de tu línea y, si reclutas para un equipo de datos o calidad, cómo contactarme: https://jesusrlgonzalez.github.io/landing/p/comprobar-el-universo-del-tablero/",
+  "resumen_de": "Ich habe die Power-BI-Seite direkt in der BI-Engine mit den eingefrorenen Python-Ergebnissen abgeglichen: 389 Zeilen, 307 richtig, 82 Fehler, Macro-F1-Differenz exakt 0."
  },
  {
   "slug": "una-lectura-extrema-merece-revision",
@@ -306,7 +321,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/predictive-quality-mlops",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Para probar esta comprobación con lotes de tu proceso, deja tus datos en esta página: https://jesusrlgonzalez.github.io/landing/p/una-lectura-extrema-merece-revision/"
+  "cta": "Demo, código y contacto en una sola página, para probarlo con lotes de tu proceso o para hablar de una vacante: https://jesusrlgonzalez.github.io/landing/p/una-lectura-extrema-merece-revision/",
+  "resumen_de": "In SECOM wurde das risikoreichste Los von einem Sensor bei +111σ bestimmt, vermutlich ein Messfehler. Deshalb prüft das Dashboard ab 10σ zuerst den Messwert, bevor das Los gesperrt wird."
  },
  {
   "slug": "cuatro-anos-de-formacion-dual-en-alemania",
@@ -326,7 +342,8 @@
   "codigo": "",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": true,
-  "cta": "Si trabajas en calidad o manufactura y quieres conversar, aquí puedes dejarme tus datos: https://jesusrlgonzalez.github.io/landing/p/cuatro-anos-de-formacion-dual-en-alemania/"
+  "cta": "Busco sumarme a un equipo de datos, calidad u operaciones en manufactura. Si tienes una vacante o quieres conversar: https://jesusrlgonzalez.github.io/landing/p/cuatro-anos-de-formacion-dual-en-alemania/",
+  "resumen_de": "Vier Jahre duale Ausbildung in der Metallbearbeitung (IHK Regensburg, ISO-9001-Betrieb) prägen bis heute, wie ich mit Qualitätsdaten arbeite."
  },
  {
   "slug": "el-costo-que-cambia-despues-del-evento",
@@ -337,7 +354,7 @@
   "cuerpo": [
    "Para reconstruir una decisión, conservaría la vigencia del costo además de la fecha del evento. En un ejemplo de cinco unidades, un precio histórico de 10 produce un total de 50; aplicar el precio posterior de 12 produciría 60. La diferencia no es una nueva compra, sino una reconstrucción con información distinta."
   ],
-  "limite": "Supuestos sintéticos, no contabilidad de una empresa. La política de valoración real debe determinarse con el responsable financiero.",
+  "limite": "Supuestos sintéticos, no contabilidad de una empresa. La política de valoración real debe determinarse con el responsable financiero. El ejemplo es pequeño a propósito: la misma comprobación se aplica a cualquier tabla real.",
   "pregunta": "¿Qué costo corresponde a una orden de enero cuando hoy conocemos un precio de febrero?",
   "oferta": "en un indicador de tu operación",
   "demo": "",
@@ -345,7 +362,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/analitica-industrial-ejemplos/blob/main/ejemplos/04_vigencia_del_costo.py",
   "codigo_requiere_repo_ejemplos": true,
   "trayectoria": false,
-  "cta": "¿Quieres probar la primera versión en un indicador de tu operación? Déjame tus datos y te escribo: https://jesusrlgonzalez.github.io/landing/p/el-costo-que-cambia-despues-del-evento/"
+  "cta": "Empresas y reclutadores: si quieren llevar este criterio a un indicador de su operación o a su equipo, aquí estoy: https://jesusrlgonzalez.github.io/landing/p/el-costo-que-cambia-despues-del-evento/",
+  "resumen_de": "Kosten mit Gültigkeitsdatum bewahren die Bedeutung historischer Vorgänge."
  },
  {
   "slug": "privacidad-antes-de-transferir-el-archivo",
@@ -356,7 +374,7 @@
   "cuerpo": [
    "En la demo de Scrap & COPQ implementé un flujo de procesamiento en el navegador con Python sobre WebAssembly. El README especifica que el archivo no se envía a un servidor. Esa arquitectura reduce una transferencia de datos; para aceptarla en un entorno empresarial comprobaría también el tráfico de red, dependencias y telemetría."
   ],
-  "limite": "Arquitectura documentada, no auditoría de seguridad independiente ni garantía absoluta de privacidad.",
+  "limite": "Arquitectura documentada, no auditoría de seguridad independiente ni garantía absoluta de privacidad. El diagnóstico ya tiene un modo «Tus datos» que procesa el Excel de una planta real dentro de tu navegador.",
   "pregunta": "¿Hace falta enviar los datos de producción a un servidor para calcular el diagnóstico?",
   "oferta": "con el registro de scrap de tu planta",
   "demo": "https://jesusrlgonzalez.github.io/scrap-copq-analytics/",
@@ -364,7 +382,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/scrap-copq-analytics/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Abrí una página para quien quiera probarlo con el registro de scrap de tu planta: https://jesusrlgonzalez.github.io/landing/p/privacidad-antes-de-transferir-el-archivo/"
+  "cta": "Si quieres probarlo con el registro de scrap de tu planta o evaluar mi perfil para tu equipo, aquí encontrarás todo: https://jesusrlgonzalez.github.io/landing/p/privacidad-antes-de-transferir-el-archivo/",
+  "resumen_de": "Die Verarbeitung im Browser vermeidet eine Datenübertragung; das tatsächliche Netzwerkverhalten sollte vor dem Einsatz geprüft werden."
  },
  {
   "slug": "un-ranking-no-demuestra-superioridad",
@@ -383,7 +402,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/aps-failure-intelligence/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Abrí una página para quien quiera probarlo con las alertas de tu flota: https://jesusrlgonzalez.github.io/landing/p/un-ranking-no-demuestra-superioridad/"
+  "cta": "¿Buscas a alguien que haga esto en tu empresa o en tu equipo? Pruébalo con las alertas de tu flota y déjame tus datos: https://jesusrlgonzalez.github.io/landing/p/un-ranking-no-demuestra-superioridad/",
+  "resumen_de": "Ein Benchmark-Vergleich belegt keine Überlegenheit, wenn die Unsicherheit keine Trennung erlaubt."
  },
  {
   "slug": "la-ausencia-tambien-informa",
@@ -402,7 +422,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/aps-failure-intelligence/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Si quieres revisarlo con las alertas de tu flota, déjame tus datos aquí: https://jesusrlgonzalez.github.io/landing/p/la-ausencia-tambien-informa/"
+  "cta": "Para empresas: prueba de la primera versión con las alertas de tu flota. Para reclutadores: mi perfil y contacto. Ambas cosas, aquí: https://jesusrlgonzalez.github.io/landing/p/la-ausencia-tambien-informa/",
+  "resumen_de": "Indikatoren für fehlende Messwerte können Information erhalten, die bei der Imputation verloren geht – entscheidend ist, wie die Lücken entstehen."
  },
  {
   "slug": "un-costo-desconocido-no-vale-cero",
@@ -413,7 +434,7 @@
   "cuerpo": [
    "En Scrap & COPQ dejé una regla explícita: si no se informa el número de nuevas contrataciones, el costo de incorporación se marca como no capturado en lugar de fijarse en cero. De ese modo el diagnóstico no transforma un dato ausente en una certeza económica."
   ],
-  "limite": "Es una regla del proyecto con datos sintéticos; no cuantifica un costo empresarial desconocido ni demuestra que incorporar personal sea la mejor intervención.",
+  "limite": "Es una regla del proyecto con datos sintéticos; no cuantifica un costo empresarial desconocido ni demuestra que incorporar personal sea la mejor intervención. El diagnóstico ya tiene un modo «Tus datos» que procesa el Excel de una planta real dentro de tu navegador.",
   "pregunta": "¿Una palanca de mejora parece barata porque falta una parte del costo?",
   "oferta": "con el registro de scrap de tu planta",
   "demo": "https://jesusrlgonzalez.github.io/scrap-copq-analytics/",
@@ -421,7 +442,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/scrap-copq-analytics/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Si quieres revisarlo con el registro de scrap de tu planta, déjame tus datos aquí: https://jesusrlgonzalez.github.io/landing/p/un-costo-desconocido-no-vale-cero/"
+  "cta": "Demo, código y contacto en una sola página, para probarlo con el registro de scrap de tu planta o para hablar de una vacante: https://jesusrlgonzalez.github.io/landing/p/un-costo-desconocido-no-vale-cero/",
+  "resumen_de": "Fehlende Einarbeitungskosten werden als „nicht erfasst“ markiert, statt stillschweigend als null zu gelten."
  },
  {
   "slug": "la-huella-que-conserva-el-experimento",
@@ -440,7 +462,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/steel-plates-quality-mlops/blob/main/docs/ml/09_model_lineage_and_batch_inference.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "¿Te gustaría verlo funcionar con las inspecciones de tu línea? Aquí puedes dejarme tus datos: https://jesusrlgonzalez.github.io/landing/p/la-huella-que-conserva-el-experimento/"
+  "cta": "Demo, código y contacto en una sola página, para probarlo con las inspecciones de tu línea o para hablar de una vacante: https://jesusrlgonzalez.github.io/landing/p/la-huella-que-conserva-el-experimento/",
+  "resumen_de": "Die Herkunftsdokumentation unterscheidet Fingerabdrücke von Daten, Aufteilung, Konfiguration und Modell."
  },
  {
   "slug": "la-restriccion-determina-el-flujo",
@@ -451,7 +474,7 @@
   "cuerpo": [
    "En un flujo didáctico en serie, las capacidades son 40, 30 y 25 piezas por hora. Aumentar la primera a 50 deja la salida teórica en 25. Si mejoramos la tercera a 35, la segunda pasa a limitar el máximo a 30. Invertiría primero donde cambie el flujo del sistema, no donde sea más fácil mejorar un indicador local."
   ],
-  "limite": "Modelo determinista sin bloqueos, pérdidas, variabilidad ni demanda limitada; una línea real puede producir menos.",
+  "limite": "Modelo determinista sin bloqueos, pérdidas, variabilidad ni demanda limitada; una línea real puede producir menos. El ejemplo es pequeño a propósito: la misma comprobación se aplica a cualquier tabla real.",
   "pregunta": "¿Dónde verificarías la restricción de tu línea antes de autorizar una inversión?",
   "oferta": "en un indicador de tu operación",
   "demo": "",
@@ -459,7 +482,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/analitica-industrial-ejemplos/blob/main/ejemplos/05_restriccion_del_flujo.py",
   "codigo_requiere_repo_ejemplos": true,
   "trayectoria": false,
-  "cta": "Si te interesa aplicarlo en un indicador de tu operación, aquí puedes dejarme tus datos para coordinar una prueba: https://jesusrlgonzalez.github.io/landing/p/la-restriccion-determina-el-flujo/"
+  "cta": "Si buscas este tipo de criterio para tu empresa o tu equipo, puedes dejarme tus datos aquí: https://jesusrlgonzalez.github.io/landing/p/la-restriccion-determina-el-flujo/",
+  "resumen_de": "Lokale Kapazitätsverbesserungen können den Durchsatz unverändert lassen, solange der Engpass bleibt."
  },
  {
   "slug": "riesgo-dentro-de-un-horizonte",
@@ -470,7 +494,7 @@
   "cuerpo": [
    "En C-MAPSS también evalué la probabilidad de falla dentro de 30 ciclos. Su puntuación de Brier fue de 0.034, frente a 0.188 de una predicción constante. Es una pregunta distinta de estimar la vida restante: no dice cuándo fallará el motor, sino qué tan probable es que lo haga antes del siguiente horizonte de decisión."
   ],
-  "limite": "Benchmark simulado. El modelo sobreestima el riesgo cuando predice entre ~5 % y ~20 %, lo que puede inducir intervenciones adicionales; su utilidad depende de los costos y las restricciones.",
+  "limite": "Benchmark simulado. El modelo sobreestima el riesgo cuando predice entre ~5 % y ~20 %, lo que puede inducir intervenciones adicionales; su utilidad depende de los costos y las restricciones. El MVP del proyecto ya convierte las órdenes de trabajo de una planta en la lista semanal de intervención.",
   "pregunta": "Para planificar una inspección, ¿necesitas una fecha exacta de falla o el riesgo dentro de un periodo útil?",
   "oferta": "con las órdenes de trabajo de tu planta",
   "demo": "https://jesusrlgonzalez.github.io/predictive-maintenance-survival-cmapss/",
@@ -478,7 +502,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/predictive-maintenance-survival-cmapss",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Si te interesa aplicarlo con las órdenes de trabajo de tu planta, aquí puedes dejarme tus datos para coordinar una prueba: https://jesusrlgonzalez.github.io/landing/p/riesgo-dentro-de-un-horizonte/"
+  "cta": "¿Te sirve para tu operación o para tu equipo? Prueba la demo con las órdenes de trabajo de tu planta o, si tienes una vacante, déjame tus datos: https://jesusrlgonzalez.github.io/landing/p/riesgo-dentro-de-un-horizonte/",
+  "resumen_de": "Eine Ausfallwahrscheinlichkeit innerhalb von 30 Zyklen beantwortet eine andere Frage als eine punktgenaue Restlebensdauer: Brier 0,034 gegenüber 0,188 (simulierte C-MAPSS-Daten)."
  },
  {
   "slug": "separar-estacionalidad-y-crecimiento",
@@ -489,7 +514,7 @@
   "cuerpo": [
    "En Predix construí el generador de demanda con efectos separados: día de la semana, quincena, diciembre, precio y crecimiento. Al conocer el valor verdadero de cada efecto, pude medir el sesgo de cada método. Por ejemplo, el efecto del sábado frente al lunes es 1.42; usar las ventas como demanda lo estima en 1.57 y el modelo censurado, en 1.41."
   ],
-  "limite": "Son efectos sembrados en tiendas ficticias, no observaciones del mercado. Con datos reales, primero comprobaría que esos patrones existen y son estables.",
+  "limite": "Son efectos sembrados en tiendas ficticias, no observaciones del mercado. Con datos reales, primero comprobaría que esos patrones existen y son estables. La app ya acepta el historial real de visitas de una ruta.",
   "pregunta": "¿Qué prueba usarías en tus ventas para distinguir un pico de temporada de un cambio estructural?",
   "oferta": "con tus rutas de reparto",
   "demo": "https://jesusrlgonzalez.github.io/predix/",
@@ -497,7 +522,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/predix",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Si quieres llevarlo con tus rutas de reparto, empieza por esta página: https://jesusrlgonzalez.github.io/landing/p/separar-estacionalidad-y-crecimiento/"
+  "cta": "Si lideras mantenimiento, calidad o datos, aquí puedes probarlo con tus rutas de reparto; si tienes una vacante, también puedes proponerme una conversación: https://jesusrlgonzalez.github.io/landing/p/separar-estacionalidad-y-crecimiento/",
+  "resumen_de": "Der synthetische Generator von Predix trennt Wochentag, Zahltag, Dezember, Preis und Wachstum; so lässt sich die Verzerrung jeder Methode an der bekannten Wahrheit messen (Samstagseffekt: 1,42 wahr; 1,57 naiv; 1,41 zensiert)."
  },
  {
   "slug": "comprobar-la-equivalencia-al-exportar",
@@ -516,7 +542,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/steel-plates-quality-mlops",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Si quieres llevarlo con las inspecciones de tu línea, empieza por esta página: https://jesusrlgonzalez.github.io/landing/p/comprobar-la-equivalencia-al-exportar/"
+  "cta": "¿Te sirve para tu operación o para tu equipo? Prueba la demo con las inspecciones de tu línea o, si tienes una vacante, déjame tus datos: https://jesusrlgonzalez.github.io/landing/p/comprobar-la-equivalencia-al-exportar/",
+  "resumen_de": "Ich habe das Steel-Plates-Modell für den Einsatz mit Node.js nach ONNX exportiert und die Gleichwertigkeit mit scikit-learn geprüft: maximale Wahrscheinlichkeitsdifferenz 8,3e-7, gleiche Klasse und gleicher Prüfstatus."
  },
  {
   "slug": "una-atribucion-puede-invertir-la-recomendacion",
@@ -527,7 +554,7 @@
   "cuerpo": [
    "En mi planta sintética de Scrap & COPQ, el proveedor C surte el 15 % del material de la línea L1 y se asocia al 42 % de las grietas. El escenario de cambiar sus lotes al proveedor A estima un ahorro neto de 0.12 M MXN, pero solo porque todos los reclamos por grieta (201,520 MXN) se atribuyen a sus lotes. Sin esa atribución, el ahorro neto es de unos −78 mil MXN. Lo dejé escrito junto a la cifra."
   ],
-  "limite": "Datos sintéticos; la atribución es un supuesto y los efectos los sembró el generador.",
+  "limite": "Datos sintéticos; la atribución es un supuesto y los efectos los sembró el generador. El diagnóstico ya tiene un modo «Tus datos» que procesa el Excel de una planta real dentro de tu navegador.",
   "pregunta": "¿Cambiar de proveedor si el ahorro depende de a quién atribuyes los reclamos?",
   "oferta": "con el registro de scrap de tu planta",
   "demo": "https://jesusrlgonzalez.github.io/scrap-copq-analytics/",
@@ -535,7 +562,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/scrap-copq-analytics",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Para probar esta comprobación con el registro de scrap de tu planta, deja tus datos en esta página: https://jesusrlgonzalez.github.io/landing/p/una-atribucion-puede-invertir-la-recomendacion/"
+  "cta": "¿Buscas a alguien que haga esto en tu empresa o en tu equipo? Pruébalo con el registro de scrap de tu planta y déjame tus datos: https://jesusrlgonzalez.github.io/landing/p/una-atribucion-puede-invertir-la-recomendacion/",
+  "resumen_de": "In meinem synthetischen Werk lohnt sich der Wechsel weg von Lieferant C nur, wenn ihm alle Rissreklamationen zugeordnet werden; sonst liegt die Nettoersparnis bei etwa −78.000 MXN."
  },
  {
   "slug": "el-costo-de-inspeccion-modifica-la-politica",
@@ -554,7 +582,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/aps-failure-intelligence/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Para probar esta comprobación con las alertas de tu flota, deja tus datos en esta página: https://jesusrlgonzalez.github.io/landing/p/el-costo-de-inspeccion-modifica-la-politica/"
+  "cta": "Si quieres verlo funcionar con las alertas de tu flota o conversar sobre una posición en tu equipo, déjame tus datos: https://jesusrlgonzalez.github.io/landing/p/el-costo-de-inspeccion-modifica-la-politica/",
+  "resumen_de": "Andere Prüfkosten ändern die Werkstattlast; ein neu gewählter Schwellenwert ist nicht nachweislich besser als der feste."
  },
  {
   "slug": "la-diferencia-que-no-justifica-complejidad",
@@ -573,7 +602,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/predictive-quality-mlops/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "¿Te gustaría verlo funcionar con lotes de tu proceso? Aquí puedes dejarme tus datos: https://jesusrlgonzalez.github.io/landing/p/la-diferencia-que-no-justifica-complejidad/"
+  "cta": "Si quieres probarlo con lotes de tu proceso o evaluar mi perfil para tu equipo, aquí encontrarás todo: https://jesusrlgonzalez.github.io/landing/p/la-diferencia-que-no-justifica-complejidad/",
+  "resumen_de": "Nahezu gleiche Imputationswerte sind kein ausreichender Beleg für einen praktischen Vorteil."
  },
  {
   "slug": "no-todas-las-familias-necesitan-reemplazo-por-edad",
@@ -584,7 +614,7 @@
   "cuerpo": [
    "En el MVP de mantenimiento de C-MAPSS definí una regla por familia: proponer sustitución por edad solo si el intervalo del parámetro Weibull β queda por encima de uno. En el ejemplo sintético de montacargas, el intervalo es 2.26–2.70; para compresores, 0.94–1.28. La segunda familia no recibe una recomendación de reemplazo por edad bajo esa regla."
   ],
-  "limite": "Ejemplo generado de órdenes de trabajo, distinto del benchmark NASA; no prueba un mecanismo de falla real ni excluye otras distribuciones.",
+  "limite": "Ejemplo generado de órdenes de trabajo, distinto del benchmark NASA; no prueba un mecanismo de falla real ni excluye otras distribuciones. El MVP del proyecto ya convierte las órdenes de trabajo de una planta en la lista semanal de intervención.",
   "pregunta": "¿Qué evidencia exigirías antes de fijar el mismo intervalo preventivo a todos tus equipos?",
   "oferta": "con las órdenes de trabajo de tu planta",
   "demo": "https://jesusrlgonzalez.github.io/predictive-maintenance-survival-cmapss/",
@@ -592,7 +622,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/predictive-maintenance-survival-cmapss/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "En esta página explico qué hace la demo y cómo probarla con las órdenes de trabajo de tu planta: https://jesusrlgonzalez.github.io/landing/p/no-todas-las-familias-necesitan-reemplazo-por-edad/"
+  "cta": "Si quieres verlo funcionar con las órdenes de trabajo de tu planta o conversar sobre una posición en tu equipo, déjame tus datos: https://jesusrlgonzalez.github.io/landing/p/no-todas-las-familias-necesitan-reemplazo-por-edad/",
+  "resumen_de": "Eine Weibull-Regel je Anlagenfamilie unterscheidet Verschleiß von Fällen, in denen ein altersbasierter Austausch nicht begründet ist."
  },
  {
   "slug": "comparar-politicas-bajo-la-misma-demanda",
@@ -603,7 +634,7 @@
   "cuerpo": [
    "En Predix comparé la regla actual de reposición y el pedido calculado mediante el pronóstico bajo la misma demanda simulada. La elección de un escenario común permite atribuir la diferencia de la simulación a las políticas y sus supuestos, no a que una tienda haya recibido una temporada más fácil."
   ],
-  "limite": "Datos sintéticos y comparación dentro de un simulador; no prueba causal de beneficio comercial fuera de él. La evaluación real requeriría controlar condiciones de operación.",
+  "limite": "Datos sintéticos y comparación dentro de un simulador; no prueba causal de beneficio comercial fuera de él. La evaluación real requeriría controlar condiciones de operación. La app ya acepta el historial real de visitas de una ruta.",
   "pregunta": "¿Cambió la política de inventario o simplemente cambió la demanda que recibió cada una?",
   "oferta": "con tus rutas de reparto",
   "demo": "https://jesusrlgonzalez.github.io/predix/",
@@ -611,7 +642,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/predix/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "¿Quieres probar la primera versión con tus rutas de reparto? Déjame tus datos y te escribo: https://jesusrlgonzalez.github.io/landing/p/comparar-politicas-bajo-la-misma-demanda/"
+  "cta": "¿Te sirve para tu operación o para tu equipo? Prueba la demo con tus rutas de reparto o, si tienes una vacante, déjame tus datos: https://jesusrlgonzalez.github.io/landing/p/comparar-politicas-bajo-la-misma-demanda/",
+  "resumen_de": "Eine gemeinsame simulierte Nachfrage ermöglicht einen faireren Vergleich von Nachschubstrategien im Simulator."
  },
  {
   "slug": "una-palanca-estimada-necesita-una-intervencion-comprobable",
@@ -622,7 +654,7 @@
   "cuerpo": [
    "En Scrap & COPQ documenté que el ahorro proyectado depende de interpretar asociaciones como causales. El repositorio propone un piloto con seguimiento antes y después mediante carta p′. Antes de decidir una expansión, añadiría un comparador o una serie temporal apropiada para separar la intervención de cambios de producción."
   ],
-  "limite": "Planta sintética; el piloto es una propuesta y un antes/después aislado no garantiza identificación causal.",
+  "limite": "Planta sintética; el piloto es una propuesta y un antes/después aislado no garantiza identificación causal. El diagnóstico ya tiene un modo «Tus datos» que procesa el Excel de una planta real dentro de tu navegador.",
   "pregunta": "¿Autorizarías una intervención industrial solo porque un modelo observacional estima un beneficio?",
   "oferta": "con el registro de scrap de tu planta",
   "demo": "https://jesusrlgonzalez.github.io/scrap-copq-analytics/",
@@ -630,7 +662,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/scrap-copq-analytics/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "¿Te gustaría verlo funcionar con el registro de scrap de tu planta? Aquí puedes dejarme tus datos: https://jesusrlgonzalez.github.io/landing/p/una-palanca-estimada-necesita-una-intervencion-comprobable/"
+  "cta": "Para empresas: prueba de la primera versión con el registro de scrap de tu planta. Para reclutadores: mi perfil y contacto. Ambas cosas, aquí: https://jesusrlgonzalez.github.io/landing/p/una-palanca-estimada-necesita-una-intervencion-comprobable/",
+  "resumen_de": "Ein geschätzter Hebel braucht einen prospektiven Interventionstest mit geeigneter Vergleichsgruppe."
  },
  {
   "slug": "capital-inmovilizado-una-decision-diferente-del-pronostico",
@@ -641,7 +674,7 @@
   "cuerpo": [
    "En Predix comparé políticas bajo demanda común. En la simulación, el inventario promedio valorado a costo pasa de 49,756 a 34,959 MXN. La diferencia permite estudiar capital inmovilizado por separado del margen perdido y la merma. Al decidir en una empresa, comprobaría también el servicio y el costo de financiar inventario."
   ],
-  "limite": "Datos sintéticos; el menor inventario no equivale a un ahorro realizado ni garantiza disponibilidad en tiendas reales.",
+  "limite": "Datos sintéticos; el menor inventario no equivale a un ahorro realizado ni garantiza disponibilidad en tiendas reales. La app ya acepta el historial real de visitas de una ruta.",
   "pregunta": "¿Qué nivel de servicio exigirías en tu operación antes de aceptar una reducción del inventario?",
   "oferta": "con tus rutas de reparto",
   "demo": "https://jesusrlgonzalez.github.io/predix/",
@@ -649,7 +682,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/predix/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Si te interesa aplicarlo con tus rutas de reparto, aquí puedes dejarme tus datos para coordinar una prueba: https://jesusrlgonzalez.github.io/landing/p/capital-inmovilizado-una-decision-diferente-del-pronostico/"
+  "cta": "Si diriges calidad u operaciones, puedes probarlo con tus rutas de reparto; si buscas talento de datos para tu equipo, ahí también está mi contacto: https://jesusrlgonzalez.github.io/landing/p/capital-inmovilizado-una-decision-diferente-del-pronostico/",
+  "resumen_de": "Predix trennt gebundenes Kapital von Prognosefehler und realisiertem Gewinn – in einem synthetischen Bestandsexperiment."
  },
  {
   "slug": "el-monitor-que-dio-una-falsa-alarma",
@@ -668,7 +702,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/predictive-quality-mlops/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Si quieres llevarlo con lotes de tu proceso, empieza por esta página: https://jesusrlgonzalez.github.io/landing/p/el-monitor-que-dio-una-falsa-alarma/"
+  "cta": "Si lideras mantenimiento, calidad o datos, aquí puedes probarlo con lotes de tu proceso; si tienes una vacante, también puedes proponerme una conversación: https://jesusrlgonzalez.github.io/landing/p/el-monitor-que-dio-una-falsa-alarma/",
+  "resumen_de": "Eine kleine, unveränderte Charge löste einen falschen PSI-Alarm aus; der Dienst verlangt jetzt eine Mindeststichprobe."
  },
  {
   "slug": "la-barra-mas-alta-no-cuenta-toda-la-historia",
@@ -687,7 +722,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/steel-plates-quality-mlops/blob/main/docs/ml/08_error_uncertainty_interpretability.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "¿Quieres probar la primera versión con las inspecciones de tu línea? Déjame tus datos y te escribo: https://jesusrlgonzalez.github.io/landing/p/la-barra-mas-alta-no-cuenta-toda-la-historia/"
+  "cta": "Si diriges calidad u operaciones, puedes probarlo con las inspecciones de tu línea; si buscas talento de datos para tu equipo, ahí también está mi contacto: https://jesusrlgonzalez.github.io/landing/p/la-barra-mas-alta-no-cuenta-toda-la-historia/",
+  "resumen_de": "Fallzahlen und Klassengröße ergänzen Fehlerraten, wenn Diagnosearbeit priorisiert wird."
  },
  {
   "slug": "elegir-un-umbral-sin-utilizar-su-examen-final",
@@ -698,7 +734,7 @@
   "cuerpo": [
    "En C-MAPSS utilicé validación agrupada anidada y ajusté el umbral de intervención en la validación interna de los motores de entrenamiento. La evaluación externa sirve para comprobar una decisión ya seleccionada. El control es distinto de impedir que una variable vea ciclos futuros."
   ],
-  "limite": "Benchmark simulado; el protocolo no valida por sí mismo la política en un taller real y depende del escenario de costos.",
+  "limite": "Benchmark simulado; el protocolo no valida por sí mismo la política en un taller real y depende del escenario de costos. El MVP del proyecto ya convierte las órdenes de trabajo de una planta en la lista semanal de intervención.",
   "pregunta": "¿Tu umbral de intervención se eligió mirando las mismas observaciones que luego lo evalúan?",
   "oferta": "con las órdenes de trabajo de tu planta",
   "demo": "https://jesusrlgonzalez.github.io/predictive-maintenance-survival-cmapss/",
@@ -706,7 +742,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/predictive-maintenance-survival-cmapss/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "¿Lo ves útil? Deja tus datos y conversamos sobre una prueba con las órdenes de trabajo de tu planta: https://jesusrlgonzalez.github.io/landing/p/elegir-un-umbral-sin-utilizar-su-examen-final/"
+  "cta": "En esta página está la demo para probarlo con las órdenes de trabajo de tu planta y, si reclutas para un equipo de datos o calidad, cómo contactarme: https://jesusrlgonzalez.github.io/landing/p/elegir-un-umbral-sin-utilizar-su-examen-final/",
+  "resumen_de": "Eine verschachtelte, gruppierte Validierung trennt die Wahl der Strategie von ihrer externen Bewertung."
  },
  {
   "slug": "comparar-turnos-sin-confundir-su-composicion",
@@ -717,7 +754,7 @@
   "cuerpo": [
    "En la planta sintética de Scrap & COPQ, las diez incorporaciones empezaron en el turno nocturno. El informe registra la asociación de la antigüedad con el rechazo. No atribuiría una diferencia al turno sin comprobar la composición de los equipos, el proceso y las condiciones de trabajo."
   ],
-  "limite": "El generador sembró patrones; la asociación no demuestra un efecto causal del turno ni permite juzgar a personas reales.",
+  "limite": "El generador sembró patrones; la asociación no demuestra un efecto causal del turno ni permite juzgar a personas reales. El diagnóstico ya tiene un modo «Tus datos» que procesa el Excel de una planta real dentro de tu navegador.",
   "pregunta": "10 incorporaciones empezaron en el turno nocturno. ¿El turno era peor o estaba aprendiendo?",
   "oferta": "con el registro de scrap de tu planta",
   "demo": "https://jesusrlgonzalez.github.io/scrap-copq-analytics/",
@@ -725,7 +762,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/scrap-copq-analytics/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Si quieres llevarlo con el registro de scrap de tu planta, empieza por esta página: https://jesusrlgonzalez.github.io/landing/p/comparar-turnos-sin-confundir-su-composicion/"
+  "cta": "Si lideras mantenimiento, calidad o datos, aquí puedes probarlo con el registro de scrap de tu planta; si tienes una vacante, también puedes proponerme una conversación: https://jesusrlgonzalez.github.io/landing/p/comparar-turnos-sin-confundir-su-composicion/",
+  "resumen_de": "Schichtvergleiche müssen die Zusammensetzung der Belegschaft und die Prozessbedingungen berücksichtigen."
  },
  {
   "slug": "como-construyo-un-caso-de-datos",
@@ -744,7 +782,8 @@
   "codigo": "",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": true,
-  "cta": "Si quieres conversar sobre un caso para tu planta o tu equipo, déjame tus datos aquí: https://jesusrlgonzalez.github.io/landing/p/como-construyo-un-caso-de-datos/"
+  "cta": "Si quieres conversar sobre un caso para tu planta o sobre una posición en tu equipo, déjame tus datos aquí: https://jesusrlgonzalez.github.io/landing/p/como-construyo-un-caso-de-datos/",
+  "resumen_de": "Sechs öffentliche Fallstudien, gleich aufgebaut: eine Entscheidung aus der Fertigung, deklarierte Datenart, getesteter Code und Grenzen neben jeder Zahl. In einer davon lautete das Urteil: nicht einführen."
  },
  {
   "slug": "espanol-y-aleman-en-la-misma-especificacion",
@@ -753,7 +792,7 @@
   "tipo_dato": "TRAYECTORIA PROFESIONAL",
   "gancho": "Hablo español como lengua materna y alemán a nivel profesional. En manufactura, eso es más que una línea del perfil.",
   "cuerpo": [
-   "Mi formación técnica y mi trabajo en planta en Alemania fueron en alemán: procedimientos, especificaciones y registros de calidad. Hoy, en México, eso me permite leer documentación técnica en alemán y explicarla en español sin perder el criterio con que se escribió. Mi inglés está en formación (A2) y lo digo para no prometer lo que aún no domino."
+   "Mi formación técnica y mi trabajo en planta en Alemania fueron en alemán: procedimientos, especificaciones y registros de calidad. Hoy, en México, eso me permite leer documentación técnica en alemán y explicarla en español sin perder el criterio con que se escribió. Mi inglés está en formación (A2) y lo digo para no prometer lo que aún no domino. Por eso resumo cada publicación en alemán."
   ],
   "limite": "Si tu planta trabaja con clientes, casas matrices o equipos alemanes, ese puente puede evitar malentendidos en especificaciones y reclamos.",
   "pregunta": "¿En qué punto se pierde más información en tu planta: en el idioma o en el criterio de la especificación?",
@@ -763,7 +802,8 @@
   "codigo": "",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": true,
-  "cta": "Si tu planta trabaja con documentación en alemán, aquí puedes dejarme tus datos: https://jesusrlgonzalez.github.io/landing/p/espanol-y-aleman-en-la-misma-especificacion/"
+  "cta": "Si tu empresa trabaja con documentación o equipos alemanes y busca un perfil de datos y calidad, aquí puedes contactarme: https://jesusrlgonzalez.github.io/landing/p/espanol-y-aleman-en-la-misma-especificacion/",
+  "resumen_de": "Muttersprache Spanisch, Deutsch auf professionellem Niveau: Ich lese deutsche technische Dokumentation und erkläre sie auf Spanisch, ohne ihre Qualitätskriterien zu verlieren."
  },
  {
   "slug": "deriva-del-proceso-o-cambio-de-instrumento",
@@ -782,7 +822,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/steel-plates-quality-mlops/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Si te interesa aplicarlo con las inspecciones de tu línea, aquí puedes dejarme tus datos para coordinar una prueba: https://jesusrlgonzalez.github.io/landing/p/deriva-del-proceso-o-cambio-de-instrumento/"
+  "cta": "Si quieres verlo funcionar con las inspecciones de tu línea o conversar sobre una posición en tu equipo, déjame tus datos: https://jesusrlgonzalez.github.io/landing/p/deriva-del-proceso-o-cambio-de-instrumento/",
+  "resumen_de": "Einheitenwechsel und Neukalibrierung können Drift-Alarme auslösen, ohne dass sich der physische Prozess verändert hat."
  },
  {
   "slug": "capacidad-no-normal-mirar-las-colas",
@@ -793,7 +834,7 @@
   "cuerpo": [
    "En un ejemplo sintético con un límite superior de 10, cinco mediciones son 7, 8, 9, 9 y 12. Una de cinco supera el límite. Antes de usar un índice de capacidad basado en supuestos de distribución, comprobaría estabilidad, representatividad y el comportamiento de las colas; el porcentaje observado aquí solo describe esta muestra."
   ],
-  "limite": "Muestra construida y muy pequeña; no estima la capacidad poblacional ni justifica un Cpk. Se necesitan especificaciones y muestreo representativo.",
+  "limite": "Muestra construida y muy pequeña; no estima la capacidad poblacional ni justifica un Cpk. Se necesitan especificaciones y muestreo representativo. El ejemplo es pequeño a propósito: la misma comprobación se aplica a cualquier tabla real.",
   "pregunta": "¿Qué ocurre si el resumen de dispersión oculta precisamente las piezas fuera de tolerancia?",
   "oferta": "en un indicador de tu operación",
   "demo": "",
@@ -801,7 +842,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/analitica-industrial-ejemplos/blob/main/ejemplos/06_colas_de_capacidad.py",
   "codigo_requiere_repo_ejemplos": true,
   "trayectoria": false,
-  "cta": "En esta página explico qué hace la demo y cómo probarla en un indicador de tu operación: https://jesusrlgonzalez.github.io/landing/p/capacidad-no-normal-mirar-las-colas/"
+  "cta": "¿Te sirve en un indicador de tu operación? Si lo quieres aplicar o tienes una vacante, déjame tus datos: https://jesusrlgonzalez.github.io/landing/p/capacidad-no-normal-mirar-las-colas/",
+  "resumen_de": "Eine beobachtete Überschreitung in einer kleinen Beispielstichprobe ist keine Schätzung der Prozessfähigkeit."
  },
  {
   "slug": "precio-y-demanda-no-confundir-observacion-con-intervencion",
@@ -812,7 +854,7 @@
   "cuerpo": [
    "En el generador de Predix, la elasticidad del precio del huevo se fija en −0.60; tratar las ventas como demanda estima −0.50. El escenario permite medir el sesgo porque la verdad está fijada de antemano. En un mercado real no usaría esa asociación para recomendar un precio sin investigar promociones, disponibilidad y selección de precios."
   ],
-  "limite": "Efectos sembrados en tiendas sintéticas, no elasticidad de consumidores reales ni experimento de precios.",
+  "limite": "Efectos sembrados en tiendas sintéticas, no elasticidad de consumidores reales ni experimento de precios. La app ya acepta el historial real de visitas de una ruta.",
   "pregunta": "¿Reducirías un precio porque el modelo estima una relación entre ventas y precio?",
   "oferta": "con tus rutas de reparto",
   "demo": "https://jesusrlgonzalez.github.io/predix/",
@@ -820,7 +862,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/predix/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "En esta página explico qué hace la demo y cómo probarla con tus rutas de reparto: https://jesusrlgonzalez.github.io/landing/p/precio-y-demanda-no-confundir-observacion-con-intervencion/"
+  "cta": "¿Buscas a alguien que haga esto en tu empresa o en tu equipo? Pruébalo con tus rutas de reparto y déjame tus datos: https://jesusrlgonzalez.github.io/landing/p/precio-y-demanda-no-confundir-observacion-con-intervencion/",
+  "resumen_de": "Eine synthetische Preiselastizität zeigt Schätzfehler, belegt aber keine reale Preiswirkung."
  },
  {
   "slug": "la-espera-crece-al-acercarse-al-limite",
@@ -831,7 +874,7 @@
   "cuerpo": [
    "En un modelo M/M/1 con servicio de 10 trabajos por hora, una llegada de 8 por hora produce una espera media en cola de 0.4 horas; con 9, aumenta a 0.9. En una decisión de capacidad, mediría la variabilidad y la espera antes de recomendar aumentar la utilización."
   ],
-  "limite": "Cálculo didáctico con llegadas Poisson, servicios exponenciales, una estación y régimen estable; no describe una fábrica real.",
+  "limite": "Cálculo didáctico con llegadas Poisson, servicios exponenciales, una estación y régimen estable; no describe una fábrica real. El ejemplo es pequeño a propósito: la misma comprobación se aplica a cualquier tabla real.",
   "pregunta": "¿Qué espera y nivel de servicio aceptarías en tu línea antes de saturar un recurso?",
   "oferta": "en un indicador de tu operación",
   "demo": "",
@@ -839,7 +882,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/analitica-industrial-ejemplos/blob/main/ejemplos/07_espera_mm1.py",
   "codigo_requiere_repo_ejemplos": true,
   "trayectoria": false,
-  "cta": "¿Lo ves útil? Deja tus datos y conversamos sobre una prueba en un indicador de tu operación: https://jesusrlgonzalez.github.io/landing/p/la-espera-crece-al-acercarse-al-limite/"
+  "cta": "Para aplicarlo en un indicador de tu operación, o para hablar de una vacante, empieza por esta página: https://jesusrlgonzalez.github.io/landing/p/la-espera-crece-al-acercarse-al-limite/",
+  "resumen_de": "Im M/M/1-Beispiel steigt die Wartezeit stark an, wenn sich die Auslastung der Kapazität nähert."
  },
  {
   "slug": "formular-el-objetivo-antes-de-optimizar",
@@ -858,7 +902,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/steel-plates-quality-mlops/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "En esta página explico qué hace la demo y cómo probarla con las inspecciones de tu línea: https://jesusrlgonzalez.github.io/landing/p/formular-el-objetivo-antes-de-optimizar/"
+  "cta": "Para empresas: prueba de la primera versión con las inspecciones de tu línea. Para reclutadores: mi perfil y contacto. Ambas cosas, aquí: https://jesusrlgonzalez.github.io/landing/p/formular-el-objetivo-antes-de-optimizar/",
+  "resumen_de": "Ein Klassifikator für Fehlerarten weist ohne fehlerfreie Beispiele keine Fehlererkennung nach."
  },
  {
   "slug": "el-error-de-ciclos-y-la-decision-de-ordenar",
@@ -869,7 +914,7 @@
   "cuerpo": [
    "En C-MAPSS reporté tanto concordancia como error de vida restante. El test oficial registra RMSE de 26.9 ciclos para landmark frente a 36.1 para edad solamente. Una lista de prioridades y un calendario requieren lecturas distintas: para comprometer una fecha comprobaría también la magnitud y dispersión del error."
   ],
-  "limite": "Benchmark NASA simulado, no precisión garantizada para una fecha de falla ni resultado de una flota real.",
+  "limite": "Benchmark NASA simulado, no precisión garantizada para una fecha de falla ni resultado de una flota real. El MVP del proyecto ya convierte las órdenes de trabajo de una planta en la lista semanal de intervención.",
   "pregunta": "¿Qué importa más para planificar una intervención: ordenar los equipos o acertar la vida restante?",
   "oferta": "con las órdenes de trabajo de tu planta",
   "demo": "https://jesusrlgonzalez.github.io/predictive-maintenance-survival-cmapss/",
@@ -877,7 +922,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/predictive-maintenance-survival-cmapss/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "Abrí una página para quien quiera probarlo con las órdenes de trabajo de tu planta: https://jesusrlgonzalez.github.io/landing/p/el-error-de-ciclos-y-la-decision-de-ordenar/"
+  "cta": "Para empresas: prueba de la primera versión con las órdenes de trabajo de tu planta. Para reclutadores: mi perfil y contacto. Ambas cosas, aquí: https://jesusrlgonzalez.github.io/landing/p/el-error-de-ciclos-y-la-decision-de-ordenar/",
+  "resumen_de": "Rangfolge und Zeitfehler beantworten unterschiedliche Fragen der Instandhaltungsplanung."
  },
  {
   "slug": "un-indicador-debe-conservar-su-definicion-al-cambiar-de-herramienta",
@@ -888,7 +934,7 @@
   "cuerpo": [
    "En Scrap & COPQ implementé consultas para COPQ mensual, Pareto y carta p′; el README documenta pruebas de resultados contra Python y ejecución en DuckDB y PostgreSQL. Lo que defiendo es el control de equivalencia de la definición, no memorizar sintaxis."
   ],
-  "limite": "Proyecto con datos sintéticos; no es una nueva ejecución ni garantía de equivalencia para toda consulta futura.",
+  "limite": "Proyecto con datos sintéticos; no es una nueva ejecución ni garantía de equivalencia para toda consulta futura. El diagnóstico ya tiene un modo «Tus datos» que procesa el Excel de una planta real dentro de tu navegador.",
   "pregunta": "¿La misma fórmula produce el mismo indicador si cambia la herramienta de cálculo?",
   "oferta": "con el registro de scrap de tu planta",
   "demo": "https://jesusrlgonzalez.github.io/scrap-copq-analytics/",
@@ -896,7 +942,8 @@
   "codigo": "https://github.com/jesusrlgonzalez/scrap-copq-analytics/blob/main/README.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "¿Quieres probar la primera versión con el registro de scrap de tu planta? Déjame tus datos y te escribo: https://jesusrlgonzalez.github.io/landing/p/un-indicador-debe-conservar-su-definicion-al-cambiar-de-herramienta/"
+  "cta": "Si diriges calidad u operaciones, puedes probarlo con el registro de scrap de tu planta; si buscas talento de datos para tu equipo, ahí también está mi contacto: https://jesusrlgonzalez.github.io/landing/p/un-indicador-debe-conservar-su-definicion-al-cambiar-de-herramienta/",
+  "resumen_de": "Prüfungen über mehrere Datenbank-Engines sichern die Bedeutung einer Kennzahl, nicht nur ihre Syntax."
  },
  {
   "slug": "sin-evidencia-objetiva-no-hay-hallazgo",
@@ -915,7 +962,8 @@
   "codigo": "",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": true,
-  "cta": "Si quieres revisar con criterio de auditoría las cifras de un modelo, déjame tus datos: https://jesusrlgonzalez.github.io/landing/p/sin-evidencia-objetiva-no-hay-hallazgo/"
+  "cta": "Si tu empresa necesita cifras de modelos revisadas con criterio de auditoría, o tienes una vacante, déjame tus datos: https://jesusrlgonzalez.github.io/landing/p/sin-evidencia-objetiva-no-hay-hallazgo/",
+  "resumen_de": "Der von CQI-IRCA zertifizierte Lehrgang zum Lead Auditor ISO 9001 (LRQA Mexiko, 2026) hat eine Regel bestätigt, die ich auf Modelle anwende: ohne objektiven Nachweis kein Befund."
  },
  {
   "slug": "liberar-una-pieza-es-una-decision",
@@ -924,7 +972,7 @@
   "tipo_dato": "TRAYECTORIA PROFESIONAL",
   "gancho": "Liberar un componente es una decisión: alguien confirma que cumple la especificación.",
   "cuerpo": [
-   "En 2022 trabajé en calidad y logística en BOCK GmbH, en Baviera, a través de una agencia de personal. En una planta certificada ISO 9001 verificaba y liberaba componentes según sus especificaciones técnicas, seguía procedimientos operativos estándar y controlaba el flujo de materiales y su trazabilidad en la línea. Antes, en el almacén de Juramondo, el foco era la exactitud de cada entrada y salida.",
+   "En Baviera trabajé en calidad y logística en BOCK GmbH, a través de una agencia de personal. En una planta certificada ISO 9001 verificaba y liberaba componentes según sus especificaciones técnicas, seguía procedimientos operativos estándar y controlaba el flujo de materiales y su trazabilidad en la línea. Antes, en el almacén de Juramondo, el foco era la exactitud de cada entrada y salida.",
    "De ahí viene una regla de mis proyectos: cuando un modelo propone aceptar o revisar una pieza, dejo claro qué decide una persona. En Steel Plates, el triaje entrega además una muestra de auditoría de las piezas aceptadas."
   ],
   "limite": "Describo funciones de planta; no las presento como experiencia en análisis de datos.",
@@ -935,7 +983,8 @@
   "codigo": "",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": true,
-  "cta": "¿Tu equipo busca a alguien que una el criterio de planta con el análisis de datos? Déjame tus datos: https://jesusrlgonzalez.github.io/landing/p/liberar-una-pieza-es-una-decision/"
+  "cta": "Si tu equipo necesita a alguien que una el criterio de planta con el análisis de datos, aquí puedes dejarme tus datos: https://jesusrlgonzalez.github.io/landing/p/liberar-una-pieza-es-una-decision/",
+  "resumen_de": "Die Freigabe von Bauteilen nach Spezifikation in einem ISO-9001-Werk in Bayern hat mich gelehrt: Jede Annahme- oder Prüfentscheidung braucht eine klar verantwortliche Person."
  },
  {
   "slug": "los-dos-defectos-que-el-monitor-no-ve",
@@ -954,6 +1003,7 @@
   "codigo": "https://github.com/jesusrlgonzalez/aps-failure-intelligence/blob/main/docs/09_stress_test_and_monitoring.md",
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": false,
-  "cta": "¿Te gustaría verlo funcionar con las alertas de tu flota? Aquí puedes dejarme tus datos: https://jesusrlgonzalez.github.io/landing/p/los-dos-defectos-que-el-monitor-no-ve/"
+  "cta": "Si lideras mantenimiento, calidad o datos, aquí puedes probarlo con las alertas de tu flota; si tienes una vacante, también puedes proponerme una conversación: https://jesusrlgonzalez.github.io/landing/p/los-dos-defectos-que-el-monitor-no-ve/",
+  "resumen_de": "Stresstests in APS decken blinde Flecken auf: doppelte Zeilen und fehlerhafte Labels brauchen andere Kontrollen."
  }
 ]

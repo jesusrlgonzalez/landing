@@ -12,8 +12,24 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent
 E = lambda t: html.escape(str(t), quote=True)
 
-INTERES_TECNICO = ['Probar la primera versión con mis datos', 'Conversar sobre una oportunidad laboral', 'Colaborar en un proyecto', 'Otro']
-INTERES_TRAYECTORIA = ['Conversación profesional', 'Oportunidad laboral', 'Colaborar en un proyecto', 'Otro']
+INTERES_TECNICO = ['Probar la primera versión con mis datos', 'Tengo una vacante o un proceso de selección', 'Colaborar en un proyecto', 'Otro']
+INTERES_TRAYECTORIA = ['Tengo una vacante o un proceso de selección', 'Conversación profesional', 'Colaborar en un proyecto', 'Otro']
+COMPETENCIAS = {
+ 'Steel Plates': ['Contrato de datos y validación de esquema', 'Evaluación única en un conjunto independiente (macro-F1 0.815)', 'Análisis de errores y política de revisión humana', 'Conciliación de Power BI con Python', 'Exportación a ONNX con equivalencia verificada'],
+ 'C-MAPSS': ['Análisis de supervivencia (Weibull AFT y Cox)', 'Validación sin fuga temporal, con prueba automática', 'Comparación de políticas de mantenimiento por costo', 'MVP que convierte órdenes de trabajo en una lista semanal'],
+ 'APS': ['Clasificación con costos asimétricos', 'Calibración isotónica y análisis de incertidumbre', 'Pruebas de estrés y monitoreo', 'Datos reales del reto Scania (IDA 2016)'],
+ 'SECOM': ['Dictamen de viabilidad basado en evidencia', 'Monitoreo de deriva (PSI) en un servicio', 'Estabilidad de explicaciones (SHAP)', 'Datos reales de semiconductores (UCI)'],
+ 'Scrap & COPQ': ['Costo de la mala calidad y Pareto por costo', 'Cartas p′ de Laney', 'Modelo validado fuera de muestra', 'SQL portable (DuckDB y PostgreSQL)', 'Procesamiento en el navegador, sin enviar datos'],
+ 'Predix': ['Pronóstico con demanda censurada (binomial negativa)', 'Simulación de políticas de inventario', 'App de campo que funciona sin conexión'],
+ 'Metodología independiente': ['Razonamiento estadístico y de operaciones', 'Ejemplos pequeños, reproducibles y con prueba automática'],
+}
+DISPONIBILIDAD = 'Busco incorporarme a un equipo de ciencia de datos, analítica industrial, calidad u operaciones. Vivo en Tlaxcala y puedo trabajar de forma presencial, híbrida o remota.'
+
+def bloque_reclutador(s, competencias):
+    lista = ''.join(f'<li>{E(c)}</li>' for c in competencias)
+    demuestra = f'<p><strong>Qué demuestra este caso:</strong></p><ul>{lista}</ul>' if competencias else ''
+    return f"""<section class="tarjeta reclutador"><h2>Para equipos de contratación</h2>{demuestra}<p>{E(DISPONIBILIDAD)}</p>
+<div class="enlaces"><a class="boton secundario" href="{E(s['linkedin'])}" rel="noopener">Ver mi perfil completo</a><a class="boton secundario" href="#t-form">Proponer una conversación</a></div></section>"""
 
 def aviso_completo(s):
     a = s['aviso']; return bool(a['responsable'] and a['domicilio'] and a['correo'])
@@ -88,7 +104,8 @@ def pagina_publicacion(s, p):
         etiqueta = 'Trayectoria profesional'
         accion = f"""<section class="tarjeta"><h2>Mi perfil completo</h2><p>Mi experiencia, formación y casos públicos están en LinkedIn y GitHub.</p>
 <div class="enlaces"><a class="boton secundario" href="{E(s['linkedin'])}" rel="noopener">Ver mi perfil de LinkedIn</a><a class="boton secundario" href="{E(s['github'])}" rel="noopener">Ver mis casos en GitHub</a></div></section>"""
-        form = formulario(s, p['slug'], p['titulo'], INTERES_TRAYECTORIA, 'Conversemos', 'Si trabajas en calidad, mantenimiento, operaciones o datos, déjame tus datos y te escribo.')
+        form = formulario(s, p['slug'], p['titulo'], INTERES_TRAYECTORIA, 'Conversemos', 'Si tienes una vacante o trabajas en calidad, mantenimiento, operaciones o datos, déjame tus datos y te escribo.')
+        accion += bloque_reclutador(s, [])
     else:
         etiqueta = f"{p['proyecto']} · {p['tipo_dato'].lower()}"
         botones = []
@@ -102,7 +119,9 @@ def pagina_publicacion(s, p):
             accion = f"""<section class="tarjeta"><h2>El ejemplo, en código</h2><p>Es un ejemplo pequeño y reproducible, con su prueba automática.</p><div class="enlaces">{''.join(botones)}</div></section>"""
         else:
             accion = ''
-        form = formulario(s, p['slug'], p['titulo'], INTERES_TECNICO, f'Pruébalo {p["oferta"]}', 'Estoy preparando pruebas de la primera versión con datos reales. Déjame tus datos y te escribo para ver si encaja con tu caso.')
+        form = formulario(s, p['slug'], p['titulo'], INTERES_TECNICO, 'Pruébalo o conversemos', f'Si eres de una empresa, coordinamos una prueba de la primera versión {p["oferta"]}. Si reclutas, cuéntame la posición.')
+        accion += bloque_reclutador(s, COMPETENCIAS.get(p['proyecto'], []))
+    resumen_de = f'<p class="nota" lang="de"><strong>Auf Deutsch:</strong> {E(p["resumen_de"])}</p>' if p.get('resumen_de') else ''
     cuerpo = f"""<span class="etiqueta">{E(etiqueta)}</span>
 <h1>{E(p['titulo'])}</h1>
 <p class="gancho">{E(p['gancho'])}</p>
@@ -110,7 +129,7 @@ def pagina_publicacion(s, p):
 <div class="rejilla">
 <div>
 <figure class="figura"><img src="{b}{img}" width="720" height="900" alt="{E(p['titulo'])}" loading="eager"></figure>
-<section class="tarjeta"><h2>De qué trata</h2>{parrafos}{limite}<p class="pregunta">{E(p['pregunta'])}</p></section>
+<section class="tarjeta"><h2>De qué trata</h2>{parrafos}{limite}<p class="pregunta">{E(p['pregunta'])}</p>{resumen_de}</section>
 {accion}
 </div>
 <div>{form}</div>
@@ -128,6 +147,7 @@ def portada(s, paginas):
 <section class="tarjeta"><h2>Qué encontrarás aquí</h2><p>Cada publicación de LinkedIn tiene su página: qué muestra el caso, sus límites, la demo y una forma de probar la primera versión con tus datos.</p>
 <div class="enlaces"><a class="boton secundario" href="{E(s['linkedin'])}" rel="noopener">LinkedIn</a><a class="boton secundario" href="{E(s['github'])}" rel="noopener">GitHub</a></div></section>
 {bloque}
+{bloque_reclutador(s, ['Formación dual de 4 años en manufactura metalmecánica (IHK Regensburg)', 'Curso y examen de Auditor Líder ISO 9001:2015, certificado por CQI-IRCA (LRQA México, 2026)', 'Seis casos públicos con código, pruebas y límites declarados', 'Español nativo y alemán profesional'])}
 </div><div>{formulario(s, 'general', 'Contacto general', INTERES_TECNICO, 'Escríbeme', 'Déjame tus datos y te respondo por correo.')}</div></div>"""
     return plantilla(s, 'Ciencia de datos para calidad y manufactura', 'Casos de datos para calidad, mantenimiento y operaciones, con demos y límites declarados.', cuerpo, '')
 
