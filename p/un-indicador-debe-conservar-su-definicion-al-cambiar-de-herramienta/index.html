@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Un indicador debe conservar su definición al cambiar de herramienta · Jesús R. L. González</title>
+<meta name="description" content="¿La misma fórmula produce el mismo indicador si cambia la herramienta de cálculo?">
+<meta name="author" content="Jesús R. L. González">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://jesusrlgonzalez.github.io/landing/p/un-indicador-debe-conservar-su-definicion-al-cambiar-de-herramienta/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Un indicador debe conservar su definición al cambiar de herramienta">
+<meta property="og:description" content="¿La misma fórmula produce el mismo indicador si cambia la herramienta de cálculo?">
+<meta property="og:url" content="https://jesusrlgonzalez.github.io/landing/p/un-indicador-debe-conservar-su-definicion-al-cambiar-de-herramienta/">
+<meta property="og:image" content="https://jesusrlgonzalez.github.io/landing/assets/img/un-indicador-debe-conservar-su-definicion-al-cambiar-de-herramienta.webp">
+<link rel="stylesheet" href="/landing/assets/estilos.css">
+</head>
+<body>
+<header class="barra"><div class="contenido"><a class="nombre" href="/landing/">Jesús R. L. González</a><span class="titular">Ciencia de datos aplicada a calidad y manufactura</span></div></header>
+<main>
+<span class="etiqueta">Scrap &amp; COPQ · datos sintéticos</span>
+<h1>Un indicador debe conservar su definición al cambiar de herramienta</h1>
+<p class="gancho">¿La misma fórmula produce el mismo indicador si cambia la herramienta de cálculo?</p>
+<p class="ir-form"><a class="boton" href="#t-form">Déjame tus datos</a></p>
+<div class="rejilla">
+<div>
+<figure class="figura"><img src="/landing/assets/img/un-indicador-debe-conservar-su-definicion-al-cambiar-de-herramienta.webp" width="720" height="900" alt="Un indicador debe conservar su definición al cambiar de herramienta" loading="eager"></figure>
+<section class="tarjeta"><h2>De qué trata</h2><p>En Scrap &amp; COPQ implementé consultas para COPQ mensual, Pareto y carta p′; el README documenta pruebas de resultados contra Python y ejecución en DuckDB y PostgreSQL. Lo que defiendo es el control de equivalencia de la definición, no memorizar sintaxis.</p><p class="limite">Proyecto con datos sintéticos; no es una nueva ejecución ni garantía de equivalencia para toda consulta futura.</p><p class="pregunta">¿La misma fórmula produce el mismo indicador si cambia la herramienta de cálculo?</p></section>
+<section class="tarjeta"><h2>Pruébalo</h2><p>Filtras por línea y turno y mueves el intervalo de mantenimiento para ver el ahorro estimado.</p>
+<div class="enlaces"><a class="boton" href="https://jesusrlgonzalez.github.io/scrap-copq-analytics/" rel="noopener">Abrir la demo</a><a class="boton secundario" href="https://github.com/jesusrlgonzalez/scrap-copq-analytics/blob/main/README.md" rel="noopener">Ver el código y sus límites</a></div>
+<p class="nota">La demo usa datos públicos, simulados o sintéticos. No es un resultado con un cliente.</p></section>
+</div>
+<div><section class="tarjeta" aria-labelledby="t-form">
+<h2 id="t-form">Pruébalo con el registro de scrap de tu planta</h2>
+<p>Estoy preparando pruebas de la primera versión con datos reales. Déjame tus datos y te escribo para ver si encaja con tu caso.</p>
+<form id="form-contacto" novalidate data-aviso-completo="no" data-linkedin="https://www.linkedin.com/in/jesus-r-l-gonzalez/">
+<input type="hidden" name="pieza" value="un-indicador-debe-conservar-su-definicion-al-cambiar-de-herramienta">
+<input type="hidden" name="titulo" value="Un indicador debe conservar su definición al cambiar de herramienta">
+<input type="hidden" name="version_aviso" value="2026-12-02">
+<div class="trampa" aria-hidden="true"><label for="sitio_web">No llenar</label><input type="text" id="sitio_web" name="sitio_web" tabindex="-1" autocomplete="off"></div>
+<div class="campo"><label for="nombre">Nombre</label><input type="text" id="nombre" name="nombre" required minlength="2" maxlength="120" autocomplete="name"></div>
+<div class="campo"><label for="correo">Correo</label><input type="email" id="correo" name="correo" required maxlength="254" autocomplete="email"></div>
+<div class="campo"><label for="empresa">Empresa <span class="opcional">(opcional)</span></label><input type="text" id="empresa" name="empresa" maxlength="150" autocomplete="organization"></div>
+<div class="campo"><label for="puesto">Puesto <span class="opcional">(opcional)</span></label><input type="text" id="puesto" name="puesto" maxlength="120" autocomplete="organization-title"></div>
+<div class="campo"><label for="interes">¿Qué te interesa?</label><select id="interes" name="interes" required>
+<option value="">Elige una opción</option>
+<option>Probar la primera versión con mis datos</option>
+<option>Conversar sobre una oportunidad laboral</option>
+<option>Colaborar en un proyecto</option>
+<option>Otro</option>
+</select></div>
+<div class="campo"><label for="mensaje">Cuéntame tu caso <span class="opcional">(opcional, sin datos confidenciales)</span></label><textarea id="mensaje" name="mensaje" maxlength="1000"></textarea></div>
+<label class="casilla"><input type="checkbox" id="acepta_aviso" name="acepta_aviso" required><span>He leído el <a href="/landing/aviso-de-privacidad/">aviso de privacidad</a> y acepto que uses mis datos para responder a mi solicitud.</span></label>
+<label class="casilla"><input type="checkbox" id="acepta_novedades" name="acepta_novedades"><span>También quiero recibir novedades sobre nuevas publicaciones y proyectos (opcional).</span></label>
+<button class="boton" type="submit">Enviar mis datos</button>
+<p class="nota">Solo pido lo necesario para escribirte. No compartas datos confidenciales de tu empresa en este formulario.</p>
+</form>
+<div id="estado-form" class="estado" role="status" aria-live="polite" hidden></div>
+</section></div>
+</div>
+</main>
+<footer><div class="contenido"><span>© 2026 Jesús R. L. González</span><span><a href="/landing/aviso-de-privacidad/">Aviso de privacidad</a> · <a href="https://www.linkedin.com/in/jesus-r-l-gonzalez/" rel="noopener">LinkedIn</a> · <a href="https://github.com/jesusrlgonzalez" rel="noopener">GitHub</a></span></div></footer>
+<script src="/landing/assets/config.js"></script>
+<script src="/landing/assets/formulario.js"></script>
+</body>
+</html>

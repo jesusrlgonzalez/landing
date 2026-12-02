@@ -1,0 +1,17 @@
+{
+ "autor": "Jesús R. L. González",
+ "titular": "Ciencia de datos aplicada a calidad y manufactura",
+ "url_base": "https://jesusrlgonzalez.github.io/landing/",
+ "ruta_base": "/landing/",
+ "linkedin": "https://www.linkedin.com/in/jesus-r-l-gonzalez/",
+ "github": "https://github.com/jesusrlgonzalez",
+ "aviso": {
+  "responsable": "Jesús R. L. González",
+  "domicilio": "",
+  "correo": "",
+  "version": "2026-12-02",
+  "conservacion_meses": 12
+ },
+ "repo_ejemplos_publicado": false,
+ "publicadas": []
+}
