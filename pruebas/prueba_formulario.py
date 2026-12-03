@@ -37,10 +37,12 @@ def main():
     with sync_playwright() as pw:
         nav = pw.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
         # 1. Sin dirección configurada el formulario queda desactivado y no envía nada
-        pg = nav.new_page(); pg.goto(url)
+        ctx0 = nav.new_context()
+        ctx0.route('**/assets/config.js', lambda r: r.fulfill(content_type='application/javascript', body='window.LANDING_CONFIG={endpoint:""};'))
+        pg = ctx0.new_page(); pg.goto(url)
         assert pg.locator('#nombre').is_disabled(), 'debería estar desactivado'
         assert 'se activará' in pg.locator('#estado-form').inner_text()
-        print('OK sin configuración: formulario desactivado'); pg.close()
+        print('OK sin configuración: formulario desactivado'); ctx0.close()
         # 2. Con dirección configurada: validación y envío
         ctx = nav.new_context(viewport={'width': 390, 'height': 844})
         ctx.route('**/assets/config.js', lambda r: r.fulfill(content_type='application/javascript', body=f'window.LANDING_CONFIG={{endpoint:"http://127.0.0.1:{API}/"}};'))
