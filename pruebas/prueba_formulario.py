@@ -38,14 +38,14 @@ def main():
         nav = pw.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
         # 1. Sin dirección configurada el formulario queda desactivado y no envía nada
         ctx0 = nav.new_context()
-        ctx0.route('**/assets/config.js', lambda r: r.fulfill(content_type='application/javascript', body='window.LANDING_CONFIG={endpoint:""};'))
+        ctx0.route('**/assets/config.js*', lambda r: r.fulfill(content_type='application/javascript', body='window.LANDING_CONFIG={endpoint:""};'))
         pg = ctx0.new_page(); pg.goto(url)
         assert pg.locator('#nombre').is_disabled(), 'debería estar desactivado'
         assert 'se activará' in pg.locator('#estado-form').inner_text()
         print('OK sin configuración: formulario desactivado'); ctx0.close()
         # 2. Con dirección configurada: validación y envío
         ctx = nav.new_context(viewport={'width': 390, 'height': 844})
-        ctx.route('**/assets/config.js', lambda r: r.fulfill(content_type='application/javascript', body=f'window.LANDING_CONFIG={{endpoint:"http://127.0.0.1:{API}/"}};'))
+        ctx.route('**/assets/config.js*', lambda r: r.fulfill(content_type='application/javascript', body=f'window.LANDING_CONFIG={{endpoint:"http://127.0.0.1:{API}/"}};'))
         pg = ctx.new_page(); errores = []; pg.on('pageerror', lambda e: errores.append(str(e)))
         pg.goto(url); pg.screenshot(path=str(SAL / 'movil.png'), full_page=True)
         pg.fill('#nombre', 'Ana Pérez'); pg.fill('#correo', 'ana@empresa.mx'); pg.select_option('#interes', index=1)
@@ -62,7 +62,7 @@ def main():
         ctx.close()
         # 3. Capturas de escritorio: una pieza técnica, una de trayectoria y el aviso
         ctx = nav.new_context(viewport={'width': 1280, 'height': 900})
-        ctx.route('**/assets/config.js', lambda r: r.fulfill(content_type='application/javascript', body=f'window.LANDING_CONFIG={{endpoint:"http://127.0.0.1:{API}/"}};'))
+        ctx.route('**/assets/config.js*', lambda r: r.fulfill(content_type='application/javascript', body=f'window.LANDING_CONFIG={{endpoint:"http://127.0.0.1:{API}/"}};'))
         pg = ctx.new_page()
         tray = next(p for p in paginas if p['trayectoria'])
         for nombre, ruta in (('escritorio_tecnica.png', f'p/{slug}/'), ('escritorio_trayectoria.png', f'p/{tray["slug"]}/'), ('aviso.png', 'aviso-de-privacidad/'), ('portada.png', '')):
