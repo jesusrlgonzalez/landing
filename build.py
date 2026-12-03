@@ -10,6 +10,9 @@ import argparse, html, json, shutil
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent
+import hashlib
+# Marca de versión de los recursos: cambia cuando cambian, para que el navegador no use una copia antigua.
+VERSION = hashlib.sha256(b''.join((RAIZ / 'assets' / f).read_bytes() for f in ('config.js', 'formulario.js', 'estilos.css'))).hexdigest()[:10]
 E = lambda t: html.escape(str(t), quote=True)
 
 INTERES_TECNICO = ['Probar la primera versión con mis datos', 'Tengo una vacante o un proceso de selección', 'Colaborar en un proyecto', 'Otro']
@@ -53,7 +56,7 @@ def plantilla(s, titulo, descripcion, cuerpo, ruta_rel, imagen='', indexar=True)
 <meta property="og:description" content="{E(descripcion)}">
 <meta property="og:url" content="{E(url)}">
 {og_img}
-<link rel="stylesheet" href="{b}assets/estilos.css">
+<link rel="stylesheet" href="{b}assets/estilos.css?v={VERSION}">
 </head>
 <body>
 <header class="barra"><div class="contenido"><a class="nombre" href="{b}">{E(s['autor'])}</a><span class="titular">{E(s['titular'])}</span></div></header>
@@ -61,8 +64,8 @@ def plantilla(s, titulo, descripcion, cuerpo, ruta_rel, imagen='', indexar=True)
 {cuerpo}
 </main>
 <footer><div class="contenido"><span>© 2026 {E(s['autor'])}</span><span><a href="{b}aviso-de-privacidad/">Aviso de privacidad</a> · <a href="{E(s['linkedin'])}" rel="noopener">LinkedIn</a> · <a href="{E(s['github'])}" rel="noopener">GitHub</a></span></div></footer>
-<script src="{b}assets/config.js"></script>
-<script src="{b}assets/formulario.js"></script>
+<script src="{b}assets/config.js?v={VERSION}"></script>
+<script src="{b}assets/formulario.js?v={VERSION}"></script>
 </body>
 </html>
 """
