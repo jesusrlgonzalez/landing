@@ -952,7 +952,7 @@
   "tipo_dato": "TRAYECTORIA PROFESIONAL",
   "gancho": "En el curso de Auditor Líder ISO 9001 aprendí una regla que hoy aplico a los modelos: sin evidencia objetiva no hay hallazgo.",
   "cuerpo": [
-   "En junio de 2026 aprobé el curso de Auditor Líder ISO 9001:2015, certificado por CQI-IRCA, y su examen (LRQA México). En una auditoría, una afirmación no basta: se sustenta con registros, observaciones o entrevistas que otra persona pueda comprobar. Trato igual cada cifra de mis proyectos: fuente, alcance y límite. Por eso, en SECOM, mi dictamen fue no desplegar el modelo: el ahorro no era distinguible de cero."
+   "En junio de 2026 aprobé el curso de Auditor Líder ISO 9001:2015, certificado por CQI-IRCA, y su examen (LRQA México). En una auditoría, una afirmación no basta: se sustenta con registros, observaciones o entrevistas que otra persona pueda comprobar. Trato igual cada cifra de mis proyectos: fuente, alcance y límite. Por eso, en SECOM, mi dictamen fue no desplegarlo todavía y reunir más datos: el ahorro no era distinguible de cero."
   ],
   "limite": "Aprobé el curso y el examen; no soy auditor registrado en IRCA.",
   "pregunta": "¿Qué evidencia pedirías antes de aceptar la cifra de un modelo en tu planta?",
@@ -963,7 +963,7 @@
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": true,
   "cta": "Si tu empresa necesita cifras de modelos revisadas con criterio de auditoría, o tienes una vacante, déjame tus datos: https://jesusrlgonzalez.github.io/landing/p/sin-evidencia-objetiva-no-hay-hallazgo/",
-  "resumen_de": "Der von CQI-IRCA zertifizierte Lehrgang zum Lead Auditor ISO 9001 (LRQA Mexiko, 2026) hat eine Regel bestätigt, die ich auf Modelle anwende: ohne objektiven Nachweis kein Befund."
+  "resumen_de": "Der von CQI-IRCA zertifizierte Lehrgang zum Lead Auditor ISO 9001 (LRQA Mexiko, 2026) hat mir eine Regel beigebracht, die ich auf Modelle anwende: ohne objektiven Nachweis kein Befund."
  },
  {
   "slug": "liberar-una-pieza-es-una-decision",
