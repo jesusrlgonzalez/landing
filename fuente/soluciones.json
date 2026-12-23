@@ -267,8 +267,8 @@
   "caso": 6,
   "titulo": "¿Cuánto producto dejo en cada tienda?",
   "sector": "Rutas y perecederos · datos sintéticos",
-  "proyecto": "Predix",
-  "demo": "https://jesusrlgonzalez.github.io/predix/",
+  "proyecto": "Balance (antes Predix)",
+  "demo": "https://jesusrlgonzalez.github.io/balance-route-orders/",
   "creencia": "«Si vendí diez, me pedían diez.»",
   "freno": "Quizá vendí diez porque no había once. La venta que se pierde no aparece en ningún reporte.",
   "recorrido": [
