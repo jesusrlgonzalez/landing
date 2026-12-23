@@ -331,7 +331,7 @@
   "tipo_dato": "TRAYECTORIA PROFESIONAL",
   "gancho": "Mi primera escuela de calidad fue una planta metalmecánica en Alemania, durante 4 años.",
   "cuerpo": [
-   "De 2013 a 2017 hice la formación profesional dual como mecánico de construcción metalúrgica en Wystrach GmbH, bajo la IHK Regensburg. El sistema dual combina la escuela profesional con el trabajo diario en la empresa. En una planta con ISO 9001 aprendí a seguir procedimientos documentados, a controlar la calidad durante el proceso y a mantener la trazabilidad de cada componente.",
+   "De 2013 a 2017 hice la formación profesional dual como mecánico de construcción metalúrgica en Wystrach GmbH, bajo la IHK Duisburg. El sistema dual combina la escuela profesional con el trabajo diario en la empresa. En una planta con ISO 9001 aprendí a seguir procedimientos documentados, a controlar la calidad durante el proceso y a mantener la trazabilidad de cada componente.",
    "Hoy trabajo con datos y ese origen se nota en cómo empiezo cada análisis: antes de modelar, pregunto cómo se midió el dato y quién lo registró."
   ],
   "limite": "Es la base de mi criterio de calidad, no experiencia en ciencia de datos; esa llegó después.",
@@ -343,7 +343,7 @@
   "codigo_requiere_repo_ejemplos": false,
   "trayectoria": true,
   "cta": "Busco sumarme a un equipo de datos, calidad u operaciones en manufactura. Si tienes una vacante o quieres conversar: https://jesusrlgonzalez.github.io/landing/p/cuatro-anos-de-formacion-dual-en-alemania/",
-  "resumen_de": "Vier Jahre duale Ausbildung in der Metallbearbeitung (IHK Regensburg, ISO-9001-Betrieb) prägen bis heute, wie ich mit Qualitätsdaten arbeite."
+  "resumen_de": "Vier Jahre duale Ausbildung in der Metallbearbeitung (IHK Duisburg, ISO-9001-Betrieb) prägen bis heute, wie ich mit Qualitätsdaten arbeite."
  },
  {
   "slug": "el-costo-que-cambia-despues-del-evento",
