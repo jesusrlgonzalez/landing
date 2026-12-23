@@ -25,7 +25,7 @@ COMPETENCIAS = {
  'APS': ['Clasificación con costos asimétricos', 'Calibración isotónica y análisis de incertidumbre', 'Pruebas de estrés y monitoreo', 'Datos reales del reto Scania (IDA 2016)'],
  'SECOM': ['Dictamen de viabilidad basado en evidencia', 'Monitoreo de deriva (PSI) en un servicio', 'Estabilidad de explicaciones (SHAP)', 'Datos reales de semiconductores (UCI)'],
  'Scrap & COPQ': ['Costo de la mala calidad y Pareto por costo', 'Cartas p′ de Laney', 'Modelo validado fuera de muestra', 'SQL portable (DuckDB y PostgreSQL)', 'Procesamiento en el navegador, sin enviar datos'],
- 'Predix': ['Pronóstico con demanda censurada (binomial negativa)', 'Simulación de políticas de inventario', 'App de campo que funciona sin conexión'],
+ 'Balance (antes Predix)': ['Pronóstico con demanda censurada (binomial negativa)', 'Simulación de políticas de inventario', 'App de campo que funciona sin conexión'],
  'Metodología independiente': ['Razonamiento estadístico y de operaciones', 'Ejemplos pequeños, reproducibles y con prueba automática'],
 }
 DISPONIBILIDAD = 'Busco incorporarme a un equipo de ciencia de datos, analítica industrial, calidad u operaciones. Vivo en Tlaxcala y puedo trabajar de forma presencial, híbrida o remota.'
