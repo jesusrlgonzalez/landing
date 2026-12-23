@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El error que decidí no esconder · Jesús R. L. González</title>
+<meta name="description" content="Una versión inicial de mi modelo predictivo llegaba a un C-index de 0.82. Tenía una fuga de información.">
+<meta name="author" content="Jesús R. L. González">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://jesusrlgonzalez.github.io/landing/p/el-error-que-decidi-no-esconder/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="El error que decidí no esconder">
+<meta property="og:description" content="Una versión inicial de mi modelo predictivo llegaba a un C-index de 0.82. Tenía una fuga de información.">
+<meta property="og:url" content="https://jesusrlgonzalez.github.io/landing/p/el-error-que-decidi-no-esconder/">
+<meta property="og:image" content="https://jesusrlgonzalez.github.io/landing/assets/img/el-error-que-decidi-no-esconder.webp">
+<link rel="stylesheet" href="/landing/assets/estilos.css?v=ea46780ea4">
+</head>
+<body>
+<header class="barra"><div class="contenido"><a class="nombre" href="/landing/">Jesús R. L. González</a><a class="nav" href="/landing/productos/">Productos y servicios</a></div></header>
+<main>
+<span class="etiqueta">C-MAPSS · datos simulados</span>
+<h1>El error que decidí no esconder</h1>
+<p class="gancho">Una versión inicial de mi modelo predictivo llegaba a un C-index de 0.82. Tenía una fuga de información.</p>
+<p class="ir-form"><a class="boton" href="#t-form">Escríbeme</a></p>
+<div class="rejilla">
+<div>
+<figure class="figura"><img src="/landing/assets/img/el-error-que-decidi-no-esconder.webp" width="720" height="900" alt="El error que decidí no esconder" loading="eager"></figure>
+<section class="tarjeta"><h2>De qué trata</h2><p>En la primera versión de C-MAPSS calculé pendientes con toda la trayectoria de cada motor, incluidos ciclos que todavía no habían ocurrido en el momento de inspeccionar. Al quitar esa fuga, la concordancia con la vida real cayó a 0.46.</p>
+<p>No borré ese paso. Rehíce el modelo para que en cada inspección use solo los últimos 20 ciclos disponibles, y añadí una prueba automática que reescribe los datos posteriores y comprueba que las variables no cambian. El modelo landmark rediseñado alcanzó una concordancia de 0.85 en la prueba oficial (IC95 % 0.80–0.89). El repositorio documenta el cambio de enfoque; son etapas distintas, no una comparación controlada de un único cambio.</p><p class="limite">Son datos simulados de NASA, con un solo régimen de operación; no es un sistema en planta. El MVP del proyecto ya convierte las órdenes de trabajo de una planta en la lista semanal de intervención.</p><p class="pregunta">¿Qué prueba usas para asegurarte de que tu modelo no ve el futuro?</p><p class="nota" lang="de"><strong>Auf Deutsch:</strong> Ein frühes C-MAPSS-Modell erreichte 0,82, weil es zukünftige Zyklen nutzte. Ohne dieses Datenleck fiel es auf 0,46; das neue Landmark-Modell erreicht 0,85, abgesichert durch einen automatischen Test gegen den Blick in die Zukunft (simulierte NASA-Daten).</p></section>
+<section class="tarjeta"><h2>Pruébalo</h2><p>Eliges la razón de costo entre falla y mantenimiento preventivo y ves qué motores conviene intervenir esta semana.</p>
+<div class="enlaces"><a class="boton" href="https://jesusrlgonzalez.github.io/predictive-maintenance-survival-cmapss/" rel="noopener">Abrir la demo</a><a class="boton secundario" href="https://github.com/jesusrlgonzalez/predictive-maintenance-survival-cmapss" rel="noopener">Ver el código y sus límites</a></div>
+<p class="nota">La demo usa datos públicos, simulados o sintéticos. No es un resultado con un cliente.</p></section><section class="tarjeta reclutador"><h2>Para equipos de contratación</h2><p><strong>Qué demuestra este caso:</strong></p><ul><li>Análisis de supervivencia (Weibull AFT y Cox)</li><li>Validación sin fuga temporal, con prueba automática</li><li>Comparación de políticas de mantenimiento por costo</li><li>MVP que convierte órdenes de trabajo en una lista semanal</li></ul><p>Busco incorporarme a un equipo de ciencia de datos, analítica industrial, calidad u operaciones. Vivo en Tlaxcala y puedo trabajar de forma presencial, híbrida o remota.</p>
+<div class="enlaces"><a class="boton secundario" href="https://www.linkedin.com/in/jesus-r-l-gonzalez/" rel="noopener">Ver mi perfil completo</a><a class="boton secundario" href="#t-form">Proponer una conversación</a></div></section>
+</div>
+<div><section class="tarjeta" aria-labelledby="t-form">
+<h2 id="t-form">Pruébalo o conversemos</h2>
+<p>Si eres de una empresa, coordinamos una prueba de la primera versión con las órdenes de trabajo de tu planta. Si reclutas, cuéntame la posición.</p>
+<div class="enlaces"><a class="boton" href="mailto:jesus.rl.gonzalez@outlook.com?subject=El%20error%20que%20decid%C3%AD%20no%20esconder">Escribirme por correo</a><a class="boton secundario" href="https://www.linkedin.com/in/jesus-r-l-gonzalez/" rel="noopener">Escribirme por LinkedIn</a></div>
+<p class="nota">No envíes archivos ni datos confidenciales en el primer mensaje. Si hacen falta, antes acordamos la confidencialidad por escrito.</p>
+<p class="nota">Responsable: Jesús R. L. González. Uso tu nombre, tu correo y lo que me escribas solo para responderte. <a href="/landing/aviso-de-privacidad/">Aviso de privacidad</a>.</p>
+</section></div>
+</div>
+</main>
+<footer><div class="contenido"><span>© 2026 Jesús R. L. González</span><span><a href="/landing/aviso-de-privacidad/">Aviso de privacidad</a> · <a href="https://www.linkedin.com/in/jesus-r-l-gonzalez/" rel="noopener">LinkedIn</a> · <a href="https://github.com/jesusrlgonzalez" rel="noopener">GitHub</a></span></div></footer>
+<script src="/landing/assets/config.js?v=ea46780ea4"></script>
+<script src="/landing/assets/formulario.js?v=ea46780ea4"></script>
+</body>
+</html>

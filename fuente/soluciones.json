@@ -1,0 +1,318 @@
+[
+ {
+  "slug": "que-camiones-reviso-primero",
+  "caso": 1,
+  "titulo": "¿Qué camiones reviso primero?",
+  "sector": "Mantenimiento de flotas · datos reales",
+  "proyecto": "APS",
+  "demo": "https://huggingface.co/spaces/JesusRLGonzalez/aps-failure-intelligence",
+  "creencia": "«El mejor sistema es el que más acierta.»",
+  "freno": "Un sistema que nunca avisa acertaría casi 98 de cada 100 veces. Y dejaría pasar todas las fallas.",
+  "recorrido": [
+   [
+    "¿Qué significa acertar en un taller?",
+    "No es contar aciertos. Es evitar el error que más duele."
+   ],
+   [
+    "¿Cuál duele más?",
+    "Una falla que se escapa cuesta 50 veces más que una revisión de sobra. Los dos errores no pesan igual, así que no los traté igual."
+   ],
+   [
+    "¿Desde qué riesgo mando un camión a revisión?",
+    "Desde el punto en que revisar sale más barato que arriesgarse. Lo fijé con otros datos, no con los de la prueba."
+   ],
+   [
+    "¿Y si el taller no puede con todo?",
+    "Medí el precio de ir corto: con 45 revisiones por cada 1,000 camiones se escapan 16 fallas; con 30, 22; con 20, 45."
+   ],
+   [
+    "¿Y si mis costos están mal?",
+    "Tripliqué el de cada revisión y la mejora siguió arriba del 90 %."
+   ],
+   [
+    "¿Me estoy engañando?",
+    "Aparté 16,000 camiones y los evalué una sola vez."
+   ]
+  ],
+  "titulo_resultado": "Lo que pasó",
+  "resultado": [
+   "Señaló 713 camiones. Ahí estaban 359 de las 375 fallas.",
+   "El costo bajó 94 % frente a no revisar ninguno, en unidades del reto."
+  ],
+  "limite": "No es dinero ni un resultado con un cliente. Dice qué revisar hoy, no cuándo fallará un camión.",
+  "pregunta": "¿Tu taller revisa por orden de llegada o por lo que cuesta equivocarse?",
+  "hueco": "Falta probarlo en una flota real, con las alertas y la capacidad de un taller.",
+  "entrega": "Tu lista semanal: qué unidad revisar primero y por qué.",
+  "datos": "un historial de alertas y revisiones, sin nombres de operadores",
+  "senales": [
+   "El taller atiende primero la unidad que más ruido hace, no la que más riesgo tiene.",
+   "Hay más alertas que manos, y alguien decide de memoria.",
+   "Una unidad que «estaba bien» se queda parada a media ruta."
+  ],
+  "propuesta": "Ordenar tus unidades por lo que cuesta equivocarse y ajustar la lista a lo que tu taller puede atender esta semana."
+ },
+ {
+  "slug": "vale-la-pena-un-modelo-de-calidad",
+  "caso": 2,
+  "titulo": "¿Vale la pena invertir en un modelo de calidad?",
+  "sector": "Compra de tecnología · datos reales",
+  "proyecto": "SECOM",
+  "demo": "https://huggingface.co/spaces/JesusRLGonzalez/predictive-quality-mlops",
+  "creencia": "«Si encuentra fallas, vale la pena comprarlo.»",
+  "freno": "Al mezclar las fechas, el resultado parecía 70 % mejor. Era una ilusión: el modelo estaba viendo el futuro.",
+  "recorrido": [
+   [
+    "¿Cómo trabajaría esto en una planta real?",
+    "Aprendería del pasado y se enfrentaría a lo que viene. Así lo probé, aunque el resultado se viera peor."
+   ],
+   [
+    "¿Cuánto cuesta cada error?",
+    "Un lote malo que se escapa, una inspección de más y un retrabajo no valen lo mismo. Le puse precio a cada uno."
+   ],
+   [
+    "¿Contra qué lo comparo?",
+    "No contra «no hacer nada», que es fácil de vencer, sino contra la mejor opción simple que la planta ya podría usar."
+   ],
+   [
+    "¿El ahorro es real o es suerte?",
+    "Salía un ahorro, pero su margen de error incluía el cero. La probabilidad de ahorrar era del 55 %: casi un volado."
+   ],
+   [
+    "¿Aguanta si cambio un supuesto?",
+    "No. Al duplicar un solo costo, el ahorro se volvió pérdida."
+   ],
+   [
+    "¿Qué le diría a quien firma?",
+    "Lo mismo que en una auditoría: sin evidencia suficiente, no se aprueba."
+   ]
+  ],
+  "titulo_resultado": "Lo que pasó",
+  "resultado": [
+   "En 313 lotes nuevos detectó 5 de 17 fallas y dio 56 falsas alarmas.",
+   "El ahorro no se distingue de cero.",
+   "Mi dictamen: no desplegar hoy y reunir más datos."
+  ],
+  "limite": "Los costos son supuestos y no se usa en ninguna planta.",
+  "pregunta": "¿Quién en tu empresa puede decir «no» antes de firmar la compra?",
+  "hueco": "Falta aplicarlo a una compra real, con los costos de una planta.",
+  "entrega": "Un dictamen de una página antes de firmar: conviene, no conviene o faltan datos.",
+  "datos": "un historial de lotes con su resultado y el costo aproximado de cada error",
+  "senales": [
+   "Un proveedor te enseña una precisión alta, pero no te dice contra qué la compara.",
+   "Nadie ha puesto en pesos lo que cuesta una falsa alarma.",
+   "La compra se decide con una demostración, no con tus datos."
+  ],
+  "propuesta": "Probar la herramienta con tu pasado, compararla con lo que ya haces y darte un dictamen que puedas defender ante dirección, aunque la respuesta sea no."
+ },
+ {
+  "slug": "que-piezas-debe-revisar-una-persona",
+  "caso": 3,
+  "titulo": "¿Qué piezas debe revisar una persona?",
+  "sector": "Inspección · datos reales",
+  "proyecto": "Steel Plates",
+  "demo": "https://huggingface.co/spaces/JesusRLGonzalez/steel-plates-quality-mlops",
+  "creencia": "«Automatizar es quitar a la persona.»",
+  "freno": "El sistema se equivocaba en una de cada cinco placas. Lo grave no es fallar: es no saber cuándo.",
+  "recorrido": [
+   [
+    "¿Dónde se equivoca?",
+    "No al azar. Casi la mitad de los errores venía de confundir dos grupos de defectos que se parecen."
+   ],
+   [
+    "¿Lo hago más complejo para que acierte siempre?",
+    "No. Siempre quedará una zona dudosa, y esconderla es más peligroso que mostrarla."
+   ],
+   [
+    "¿Y si le pido que reconozca sus dudas?",
+    "Ahí cambió todo. Si está seguro, decide. Si duda, llama a una persona."
+   ],
+   [
+    "¿Cuánta seguridad es suficiente?",
+    "Fijé el límite con los datos de desarrollo, antes de aplicarlo a la prueba final. Moverlo después habría sido hacer trampa."
+   ],
+   [
+    "¿Qué gana el inspector?",
+    "Deja de mirar todo por igual. Su experiencia va a los casos donde de verdad hace falta."
+   ],
+   [
+    "¿Qué falta?",
+    "Que pida menos ayuda. Hoy la pide demasiado, y prefiero decirlo."
+   ]
+  ],
+  "titulo_resultado": "Lo que pasó",
+  "resultado": [
+   "Mandó a revisión 261 de 389 placas. Ahí quedaron 81 de los 82 errores.",
+   "De las 128 que decidió solo, falló una."
+  ],
+  "limite": "Todas las placas ya eran defectuosas: dice qué defecto tienen, no si una pieza es buena. Y todavía pide ayuda en dos de cada tres.",
+  "pregunta": "¿Tu inspección automática sabe decir «no estoy segura»?",
+  "hueco": "Falta probarlo con piezas buenas y malas de una misma planta.",
+  "entrega": "Un filtro que resuelve lo seguro y manda lo dudoso a tu inspector.",
+  "datos": "mediciones de piezas ya clasificadas por tus inspectores",
+  "senales": [
+   "Tus inspectores revisan todo por igual y terminan cansados.",
+   "El sistema automático acierta casi siempre, pero nadie sabe cuándo no creerle.",
+   "Los reclamos llegan por piezas que alguien ya había aprobado."
+  ],
+  "propuesta": "Separar lo seguro de lo dudoso con una regla fijada de antemano, para que la experiencia de tu gente vaya a donde hace falta."
+ },
+ {
+  "slug": "donde-se-va-el-dinero-del-scrap",
+  "caso": 4,
+  "titulo": "¿Dónde se me va el dinero del scrap?",
+  "sector": "Costo de la mala calidad · planta sintética",
+  "proyecto": "Scrap & COPQ",
+  "demo": "https://huggingface.co/spaces/JesusRLGonzalez/scrap-copq-analytics",
+  "creencia": "«Ataquemos el defecto que más se repite.»",
+  "freno": "Un defecto era solo el 5 % de las piezas desechadas, pero el 16 % del costo. El reporte de piezas lo escondía.",
+  "recorrido": [
+   [
+    "¿Puedo confiar en el reporte?",
+    "Primero lo limpié y anoté cada corrección. Una cifra sin rastro no se puede defender."
+   ],
+   [
+    "¿Cuento piezas o dinero?",
+    "Dinero. Al cambiar la unidad, cambió la lista de prioridades."
+   ],
+   [
+    "¿Esto es un problema o es lo de siempre?",
+    "Todo proceso varía. Separé la variación normal de la que avisa que algo cambió, para no corregir lo que no está roto."
+   ],
+   [
+    "¿Dónde se concentra?",
+    "En una sola línea estaba casi la mitad del costo. El problema dejó de ser «la planta» y tuvo dirección."
+   ],
+   [
+    "¿Qué arreglo primero?",
+    "Antes de proponer, calculé cuánto devolvería cada cambio y le resté lo que cuesta hacerlo."
+   ],
+   [
+    "¿Funcionará?",
+    "No lo sé hasta probarlo. Una relación en los datos no demuestra una causa."
+   ]
+  ],
+  "titulo_resultado": "Lo que pasó",
+  "resultado": [
+   "Una línea concentra el 49 % del costo del scrap.",
+   "Tres cambios suman un ahorro estimado de 1.23 M MXN al año.",
+   "El mayor no era comprar equipo: era ajustar el mantenimiento preventivo, 1.03 M."
+  ],
+  "limite": "La planta es ficticia y el ahorro, una estimación. En una real, primero va un piloto.",
+  "pregunta": "¿Tu reporte de scrap está en piezas o en pesos?",
+  "hueco": "Falta el Excel de una planta real y un piloto que compruebe el ahorro.",
+  "entrega": "Un diagnóstico en pesos: qué defecto, en qué línea y qué atacar primero.",
+  "datos": "tu reporte de scrap con fecha, línea, defecto, cantidad y costo",
+  "senales": [
+   "El reporte dice cuántas piezas se tiraron, pero no cuánto costaron.",
+   "Cada junta ataca el defecto más frecuente y el costo no baja.",
+   "Producción, calidad y finanzas traen números distintos."
+  ],
+  "propuesta": "Pasar tu scrap de piezas a pesos, ubicar la línea y el defecto que más pesan, y probar un solo cambio antes de pedir presupuesto."
+ },
+ {
+  "slug": "por-edad-o-por-desgaste",
+  "caso": 5,
+  "titulo": "¿Cambio el equipo por edad o por desgaste?",
+  "sector": "Mantenimiento por condición · datos simulados",
+  "proyecto": "C-MAPSS",
+  "demo": "https://huggingface.co/spaces/JesusRLGonzalez/predictive-maintenance-survival-cmapss",
+  "creencia": "«Cambiar a tiempo fijo es lo más seguro.»",
+  "freno": "Dos equipos con la misma edad no llegan igual de gastados. El calendario no lo ve.",
+  "recorrido": [
+   [
+    "¿Qué pago si cambio pronto?",
+    "Tiro vida útil que ya compré. Es una pérdida callada: nadie la reporta."
+   ],
+   [
+    "¿Y si cambio tarde?",
+    "Paro la línea. Esa pérdida sí hace ruido, y por miedo a ella se cambia todo antes de tiempo."
+   ],
+   [
+    "¿Qué debería preguntar entonces?",
+    "No «¿cuántas horas lleva?», sino «¿cuánto le queda?»."
+   ],
+   [
+    "¿Cuándo intervengo?",
+    "Solo cuando el desgaste se nota. Si no hay señal, no invento una."
+   ],
+   [
+    "¿Cabe en la semana?",
+    "La lista respeta lo que el taller puede atender. Un plan que no cabe no es un plan."
+   ],
+   [
+    "¿Depende de mis costos?",
+    "Sí, y lo medí: probé fallas desde 2 hasta 50 veces más caras que un preventivo. La ventaja cambió, pero no desapareció."
+   ]
+  ],
+  "titulo_resultado": "Lo que pasó",
+  "resultado": [
+   "40 % menos costo que cambiar por edad, si una falla cuesta diez veces un preventivo.",
+   "Con otros costos, la ventaja va del 28 % al 45 %.",
+   "Entre dos equipos, acierta cuál fallará antes en 85 de cada 100 comparaciones."
+  ],
+  "limite": "Son motores simulados y costos ilustrativos, no una instalación real.",
+  "pregunta": "¿Cuántas piezas buenas tiraste este año porque «ya tocaba»?",
+  "hueco": "Falta probarlo con órdenes de trabajo reales.",
+  "entrega": "Un plan semanal que cabe en la capacidad de tu taller.",
+  "datos": "tus órdenes de trabajo con equipo, fecha y tipo de intervención",
+  "senales": [
+   "Cambias componentes por calendario y muchos salen en buen estado.",
+   "Aun así, la línea se detiene por el que nadie esperaba.",
+   "El plan preventivo pide más horas de las que tiene tu gente."
+  ],
+  "propuesta": "Leer en tus órdenes de trabajo cuánto duran de verdad tus equipos y proponer una lista semanal que quepa en tu capacidad."
+ },
+ {
+  "slug": "cuanto-producto-dejo-en-cada-tienda",
+  "caso": 6,
+  "titulo": "¿Cuánto producto dejo en cada tienda?",
+  "sector": "Rutas y perecederos · datos sintéticos",
+  "proyecto": "Predix",
+  "demo": "https://jesusrlgonzalez.github.io/predix/",
+  "creencia": "«Si vendí diez, me pedían diez.»",
+  "freno": "Quizá vendí diez porque no había once. La venta que se pierde no aparece en ningún reporte.",
+  "recorrido": [
+   [
+    "¿Qué me dice un producto agotado?",
+    "No que acerté, sino que la demanda fue de diez o más. Lo traté como una pista, no como un éxito."
+   ],
+   [
+    "¿Qué pasa si lo ignoro?",
+    "Aprendo de ventas recortadas, pido de menos y vuelvo a agotar. El error se alimenta solo."
+   ],
+   [
+    "¿Conviene no quedarse nunca corto?",
+    "Tampoco. En perecederos, lo que sobra se tira. Busqué el punto entre perder la venta y tirar el producto."
+   ],
+   [
+    "¿Es igual para todo?",
+    "No. Cada producto tiene su propio equilibrio, y así lo calculé."
+   ],
+   [
+    "¿Quién toma la decisión y dónde?",
+    "Un repartidor, de pie, a veces sin señal. Por eso lo llevé a un teléfono que funciona sin conexión."
+   ],
+   [
+    "¿Contra qué lo comparo?",
+    "Contra la regla que el tendero ya usa. Ganarle a la costumbre es la prueba que importa."
+   ]
+  ],
+  "titulo_resultado": "Lo que pasó, en simulación",
+  "resultado": [
+   "El error de pronóstico bajó de 31.7 % a 22.1 %.",
+   "52 % menos merma y 30 % menos inventario que con la regla actual.",
+   "El costo de surtir mal bajó 46 %."
+  ],
+  "limite": "Son tres tiendas ficticias y cinco productos. Falta probarlo en una ruta real.",
+  "pregunta": "¿Cuánto vendiste la semana pasada que nunca supiste que perdiste?",
+  "hueco": "Falta probarlo en una ruta real, con un antes y un después.",
+  "entrega": "Un pedido sugerido por tienda y por producto, en el teléfono del repartidor.",
+  "datos": "ventas por tienda y producto, con los días en que se agotó",
+  "senales": [
+   "En una tienda sobra producto y en la siguiente ya no hay.",
+   "El pedido se hace por costumbre: lo mismo que la semana pasada.",
+   "Las devoluciones se cuentan; las ventas perdidas, no."
+  ],
+  "propuesta": "Contar también lo que no se vendió por falta de producto y sugerir cuánto dejar en cada tienda, desde el teléfono y sin señal."
+ }
+]
