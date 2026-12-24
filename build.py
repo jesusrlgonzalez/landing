@@ -196,7 +196,7 @@ def portada(s, paginas):
 <section class="tarjeta"><h2>Qué encontrarás aquí</h2><p>Cada publicación de LinkedIn tiene su página: qué muestra el caso, sus límites, la demo y una forma de probar la primera versión con tus datos.</p>
 <div class="enlaces"><a class="boton" href="{s['ruta_base']}productos/">Ver productos y servicios</a><a class="boton secundario" href="{E(s['linkedin'])}" rel="noopener">LinkedIn</a><a class="boton secundario" href="{E(s['github'])}" rel="noopener">GitHub</a></div></section>
 {bloque}
-{bloque_reclutador(s, ['Formación dual de 4 años en manufactura metalmecánica (IHK Regensburg)', 'Curso y examen de Auditor Líder ISO 9001:2015, certificado por CQI-IRCA (LRQA México, 2026)', 'Seis casos públicos con código, pruebas y límites declarados', 'Español nativo y alemán profesional'])}
+{bloque_reclutador(s, ['Formación dual de 4 años en manufactura metalmecánica (IHK Duisburg)', 'Curso y examen de Auditor Líder ISO 9001:2015, certificado por CQI-IRCA (LRQA México, 2026)', 'Seis casos públicos con código, pruebas y límites declarados', 'Español nativo y alemán profesional'])}
 </div><div>{formulario(s, 'general', 'Contacto general', INTERES_TECNICO, 'Escríbeme', 'Cuéntame qué decisión quieres mejorar y te respondo por correo.')}</div></div>"""
     return plantilla(s, 'Ciencia de datos para calidad y manufactura', 'Casos de datos para calidad, mantenimiento y operaciones, con demos y límites declarados.', cuerpo, '')
 
